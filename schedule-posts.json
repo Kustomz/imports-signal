@@ -39,6 +39,12 @@
       "text": "# THE HOLIDAY PURSUIT\n\nDecember 22, 2026 – December 31, 2026\n\n100 races — prize car at 70 wins\n\n__Prize Car (70 wins):__\nNilu27 NILU SUMAC RED\n```\nNilu27_NILUSUMAC_2025\n```\n\n__Lock-In Cars (Slots 1-5):__\nLB Lamborghini Aventador Coupé\n```\nLamborghini_LBAventadorLP7004Reward_2011\nLamborghini_LBAventadorLP7004RewardGold_2011\nLamborghini_LBAventadorLP7004RewardRecycled_2011\nLamborghini_LBAventadorLP7004RewardVIP_2011\n```\nLB Silhouette Mazda RX-7\n```\nMazda_LBSuperSilhouetteRX7_1993\nMazda_LBSuperSilhouetteRX7SE_1993\n```\nABT Audi RS7-R\n```\nAudi_ABTRS7RReward_2020\nAudi_ABTRS7RRewardRecycled_2020\n```\nZenvo Aurora Tur\n```\nZenvo_AuroraTur_2024\nZenvo_AuroraTurReward_2024\nZenvo_AuroraTurRewardRecycled_2024\n```\nAston Martin DBR22\n```\nAstonMartin_DBR22_2023\n```\n\nHappy Modding!",
       "image": "images/holiday-pursuit.png",
       "channel": 1580930182544625714
+    },
+    {
+      "key": "skyborne-sprint",
+      "text": "# SKYBORNE SPRINT\n\nDecember 24, 2026 – December 31, 2026\n\n60 races — prize car at 60 wins\n\n__Prize Car (60 wins):__\nCzinger 21C HDF\n```\nCzinger_21C_2021\n```\n\n__Lock-In Cars — Slot 1:__\nPorsche 718 Boxster S\n```\nPorsche_718BoxsterS_2017\n```\n2017 Honda Civic Type R\n```\nHonda_CivicTypeR_2017\n```\nVolkswagen Golf GTI Rocket Bunny\n```\nVolkswagen_RocketBunnyGolfGTI_2014\n```\nLotus Exige LF1\n```\nLotus_ExigeLF1_2014\n```\nArk Performance Hyundai Veloster\n```\nHyundai_VelosterTurboRSpecARK_2014\n```\nAlpine A110\n```\nAlpine_A110_2018\n```\nMINI John Cooper Works GP\n```\nMini_CooperJCWGP_2020\n```\nRocket Bunny Mazda MX-5 Miata\n```\nMazda_PandeMMX5_2016\n```\n2014 BMW M235i Coupé\n```\nBMW_M235iCoupe_2014\n```\nFord F-150 SVT Raptor\n```\nFord_F150SVTRaptor_2014\n```\nAudi RS 5 Coupé\n```\nAudi_RS5Coupe_2014\n```\nDodge Challenger SRT Hellcat\n```\nDodge_ChallengerSRTHellcat_2015\nDodge_ChallengerSRTHellcatReward_2015\nDodge_ChallengerSRTHellcatRewardRecycled_2015\n```\nHyundai Elantra N\n```\nHyundai_ElantraNReward_2022\nHyundai_ElantraNRewardRecycled_2022\n```\n\n__Lock-In Cars — Slots 2 & 3:__\nChevrolet Corvette C7.R\n```\nChevrolet_CorvetteC7REditionReward_2015\nChevrolet_CorvetteC7REditionRewardRecycled_2015\n```\nDodge Viper ACR\n```\nDodge_ViperACRReward_2016\nDodge_ViperACRRewardRecycled_2016\n```\n\nHappy Modding!",
+      "image": "images/skyborne-sprint.png",
+      "channel": 1577755977942441994
     }
   ]
 }
