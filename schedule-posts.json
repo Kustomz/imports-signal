@@ -123,6 +123,12 @@
       "text": "# CREW'S CODE: CHALLENGER'S RUN V\n\nJanuary 23, 2027 – February 5, 2027\n\n60 races — prize car on completion\n\n__Prize Car:__\nDom Toretto's Dodge Charger R/T 'Tantrum'\n```\nDodge_ChargerTantrumF9_1970\n```\n\n__Lock-In Cars (Slots 1-3):__\n```\nToyota_GRSupraF9_2020\nMercedesAMG_GTSF8_2015\nHonda_S2000F1_2001\nHonda_S2000F2_2001\n```\n\nNeed a wildly fast ride for Chapter V? Defeat Dana and claim the Tantrum.\n\nHappy Modding!",
       "image": "images/fnf-challengers-run-v.png",
       "channel": 1580930182544625714
+    },
+    {
+      "key": "hypercar-sanctum-flash",
+      "text": "# HYPERCAR SANCTUM: FLASH\n\nJanuary 23, 2027 – January 31, 2027\n\n30 races, Route 66 Night — one car, one slot. This is a Flash event: no prize car at the finish. Acquire the Fenomeno, lock it in, and race it for parts.\n\n__Flash Car:__\nLamborghini Fenomeno\n```\nLamborghini_Fenomeno_2026\n```\n\nRaces 1-3 are showcase drives in the Fenomeno. Races 4-30 need your own locked in.\n\n__Milestones:__\n$1,250,000 · 675 Gold · Fenomeno fusions · Stage 6 parts at 15 and 25 wins · 10 Gold Keys at 30 wins\n\nBase Fenomeno only — the Fenomeno R and Roadster are not in this one.\n\nHappy Modding!",
+      "image": "images/hypercar-sanctum.png",
+      "channel": 1580930182544625714
     }
   ]
 }
