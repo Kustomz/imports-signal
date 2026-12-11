@@ -1,55 +1,62 @@
 {
-  "kind": "csr2-leaked-posts",
-  "posts": [
-    {
-      "key": "library-35391-35439",
-      "parts": [
-        "# 🚗 Future Cars — Library Moves (db 35439)\n\n**Liveries moved:** Bugatti_TourbillonEquipePurSang_1, Chevrolet_CamaroZ28LPClassicWhite_1, Chevrolet_CamaroZ28LPClassic_1, Chevrolet_HotWheelsCorvetteC3_1, Czinger_21CSpyder_1, Dodge_ChargerSuperBee_1, Dodge_ChargerSuperBee_2, Lamborghini_FenomenoRoadster_1, Lamborghini_UrusSEPerformanteArancio_1, Lamborghini_UrusSEPerformanteBlu_1, Lamborghini_UrusSEPerformanteGiallo_1, Lamborghini_UrusSEPerformanteGrigio_1, Lamborghini_UrusSEPerformanteRosso_1, Lamborghini_UrusSEPerformanteVerde_1, Plymouth_GTXLPClassic_1, Plymouth_GTXLPClassic_2, Plymouth_GTXLPClassic_3, Plymouth_GTXLPClassic_4, Plymouth_GTXLPClassic_5, Plymouth_GTXLPClassic_6, Porsche_911FlachbauRS_1, Renault_5TurboLPClassic_1.\n\nStaged on the CDN — not a store release. No date is promised."
-      ],
-      "images": []
-    },
-    {
-      "key": "event-35391-35439-assets_client_metadata_90s_duality_2",
-      "parts": [
-        "# 🏆 90S Duality 2 (db 35439)\n\n**Moved:** 2027-03-20 10:00:00 GMT → 2026-12-03 10:00:00 GMT (ends 2026-12-10 10:00:00 GMT, was 2027-03-27 10:00:00 GMT).\n\n8 data change(s) in the event config in total.\n\nStaged on the CDN — not a store release. No date is promised."
-      ],
-      "images": []
-    },
-    {
-      "key": "library-35391-35439-cameras",
-      "parts": [
-        "# 🚗 Future Cars — Library Moves (db 35439) — follow-up\n\n**17 car(s) lost their camera entries** (a library scrub — the libraries oscillate; a scrub is not a cancellation):\n\n```\nAudi_RS5Touring_2026\nChevrolet_CorvetteC8ZR1SS_2024\nChevrolet_CorvetteGrandSportF5_1966\nChevrolet_HotWheelsCorvetteC3_1968\nChevrolet_HotWheelsElCamino_1971\nChevrolet_WeaverCustoms3100_1956\nDodge_ChargerSuperBee_2027\nFord_HotWheelsMustangGT_2005\nHotWheels_BoneShaker_2011\nHotWheels_DeoraII_2003\nHotWheels_TwinMill_2001\nLamborghini_FenomenoRoadster_2027\nLamborghini_GallardoSuperleggera_2011\nMaserati_GranTurismoTrofeo_2023\nPontiac_NHRFirebird_1970\nPorsche_911FlachbauRS_2026\nPorsche_911GT3SC_2027\n```\n\nStaged on the CDN — not a store release. No date is promised."
-      ],
-      "images": []
-    },
-    {
-      "key": "event-35659-35826-assets_client_metadata_jerrys_vault_finale_sd",
-      "parts": [
-        "# 🏆 Jerrys Vault Finale Sd (db 35826)\n\n8 data change(s) in the event config in total.\n\nStaged on the CDN — not a store release. No date is promised."
-      ],
-      "images": []
-    },
-    {
-      "key": "new-branch-6-9-0-release-ota-1-36092",
-      "parts": [
-        "# 🌿 New Branch Staged — 6_9_0_Release_OTA_1\n\n**6_9_0_Release_OTA_1** has appeared on the CDN, first seen at **db 36092**.\n\n• Product version: **6.9.81**\n• Assets: **24,465**\n\nDiffed against its parent line **6_9_0_Release** (db 35927).\n\nStaged on the CDN — not a store release. No date is promised."
-      ],
-      "images": []
-    },
-    {
-      "key": "new-cars-b621a29f678f",
-      "parts": [
-        "# 🚗 New Cars in 6.9.0 OTA 1 (6.9.81)\n\n**19 new car(s)** on this version's new-cars list:\n\n```\nChevrolet_WeaverCustoms3100_1956\nLamborghini_GallardoSuperleggera_2011\nMaserati_GranTurismoTrofeoReward_2023\nMaserati_GranTurismoTrofeoRewardRecycled_2023\nNilu27_NILUSUMAC_2025\nAudi_RS5TouringReward_2026\nAudi_RS5TouringRewardRecycled_2026\nChevrolet_CorvetteGrandSportF5_1966\nChevrolet_HotWheelsElCamino_1971\nDodge_ChargerSuperBee_2027\nFord_HotWheelsMustangGT_2005\nHotWheels_BoneShaker_2011\nHotWheels_DeoraII_2003\nHotWheels_TwinMill_2001\nLamborghini_FenomenoRReward_2027\nLamborghini_FenomenoRRewardRecycled_2027\nPorsche_911FlachbauRS_2026\nPorsche_911GT3SCReward_2027\nPorsche_911GT3SCRewardRecycled_2027\n```\n\nStaged on the CDN — not a store release. No date is promised."
-      ],
-      "images": []
-    },
-    {
-      "key": "legends-scrub-36114",
-      "parts": [
-        "# 👀 Four Legends Cars Shown — Then Hidden\n\nThe 6.9.0 OTA 1 staging put **four new LP Classics in the Legends Forever showroom** (db36092) — then NM pulled them back out a few hours later (db36114, showroom 11 → 7). We caught the window.\n\n```\nChevrolet_CamaroZ28LPClassic_1972\nPlymouth_GTXLPClassic_1970\nPontiac_FirebirdTransAMLPClassic_1986\nRenault_5TurboLPClassic_1982\n```\n\nAll four already have named LP Classic liveries in the game libraries (found Dec 8) — the cars are prepped, they're just not on the floor yet. Same showroom setup as the Charger R/T LP, C2 Stingray LP Classic, and Skyline 2000GT-R LP Classic that stayed.\n\nStaged on the CDN — not a store release. No date is promised.\n\nHappy Modding!"
-      ],
-      "images": []
-    }
-  ],
-  "updated": "2026-12-11T13:06:13Z"
+ "kind": "csr2-leaked-posts",
+ "posts": [
+  {
+   "key": "library-35391-35439",
+   "parts": [
+    "# \ud83d\ude97 Future Cars \u2014 Library Moves (db 35439)\n\n**Liveries moved:** Bugatti_TourbillonEquipePurSang_1, Chevrolet_CamaroZ28LPClassicWhite_1, Chevrolet_CamaroZ28LPClassic_1, Chevrolet_HotWheelsCorvetteC3_1, Czinger_21CSpyder_1, Dodge_ChargerSuperBee_1, Dodge_ChargerSuperBee_2, Lamborghini_FenomenoRoadster_1, Lamborghini_UrusSEPerformanteArancio_1, Lamborghini_UrusSEPerformanteBlu_1, Lamborghini_UrusSEPerformanteGiallo_1, Lamborghini_UrusSEPerformanteGrigio_1, Lamborghini_UrusSEPerformanteRosso_1, Lamborghini_UrusSEPerformanteVerde_1, Plymouth_GTXLPClassic_1, Plymouth_GTXLPClassic_2, Plymouth_GTXLPClassic_3, Plymouth_GTXLPClassic_4, Plymouth_GTXLPClassic_5, Plymouth_GTXLPClassic_6, Porsche_911FlachbauRS_1, Renault_5TurboLPClassic_1.\n\nStaged on the CDN \u2014 not a store release. No date is promised."
+   ],
+   "images": []
+  },
+  {
+   "key": "event-35391-35439-assets_client_metadata_90s_duality_2",
+   "parts": [
+    "# \ud83c\udfc6 90S Duality 2 (db 35439)\n\n**Moved:** 2027-03-20 10:00:00 GMT \u2192 2026-12-03 10:00:00 GMT (ends 2026-12-10 10:00:00 GMT, was 2027-03-27 10:00:00 GMT).\n\n8 data change(s) in the event config in total.\n\nStaged on the CDN \u2014 not a store release. No date is promised."
+   ],
+   "images": []
+  },
+  {
+   "key": "library-35391-35439-cameras",
+   "parts": [
+    "# \ud83d\ude97 Future Cars \u2014 Library Moves (db 35439) \u2014 follow-up\n\n**17 car(s) lost their camera entries** (a library scrub \u2014 the libraries oscillate; a scrub is not a cancellation):\n\n```\nAudi_RS5Touring_2026\nChevrolet_CorvetteC8ZR1SS_2024\nChevrolet_CorvetteGrandSportF5_1966\nChevrolet_HotWheelsCorvetteC3_1968\nChevrolet_HotWheelsElCamino_1971\nChevrolet_WeaverCustoms3100_1956\nDodge_ChargerSuperBee_2027\nFord_HotWheelsMustangGT_2005\nHotWheels_BoneShaker_2011\nHotWheels_DeoraII_2003\nHotWheels_TwinMill_2001\nLamborghini_FenomenoRoadster_2027\nLamborghini_GallardoSuperleggera_2011\nMaserati_GranTurismoTrofeo_2023\nPontiac_NHRFirebird_1970\nPorsche_911FlachbauRS_2026\nPorsche_911GT3SC_2027\n```\n\nStaged on the CDN \u2014 not a store release. No date is promised."
+   ],
+   "images": []
+  },
+  {
+   "key": "event-35659-35826-assets_client_metadata_jerrys_vault_finale_sd",
+   "parts": [
+    "# \ud83c\udfc6 Jerrys Vault Finale Sd (db 35826)\n\n8 data change(s) in the event config in total.\n\nStaged on the CDN \u2014 not a store release. No date is promised."
+   ],
+   "images": []
+  },
+  {
+   "key": "new-branch-6-9-0-release-ota-1-36092",
+   "parts": [
+    "# \ud83c\udf3f New Branch Staged \u2014 6_9_0_Release_OTA_1\n\n**6_9_0_Release_OTA_1** has appeared on the CDN, first seen at **db 36092**.\n\n\u2022 Product version: **6.9.81**\n\u2022 Assets: **24,465**\n\nDiffed against its parent line **6_9_0_Release** (db 35927).\n\nStaged on the CDN \u2014 not a store release. No date is promised."
+   ],
+   "images": []
+  },
+  {
+   "key": "new-cars-b621a29f678f",
+   "parts": [
+    "# \ud83d\ude97 New Cars in 6.9.0 OTA 1 (6.9.81)\n\n**19 new car(s)** on this version's new-cars list:\n\n```\nChevrolet_WeaverCustoms3100_1956\nLamborghini_GallardoSuperleggera_2011\nMaserati_GranTurismoTrofeoReward_2023\nMaserati_GranTurismoTrofeoRewardRecycled_2023\nNilu27_NILUSUMAC_2025\nAudi_RS5TouringReward_2026\nAudi_RS5TouringRewardRecycled_2026\nChevrolet_CorvetteGrandSportF5_1966\nChevrolet_HotWheelsElCamino_1971\nDodge_ChargerSuperBee_2027\nFord_HotWheelsMustangGT_2005\nHotWheels_BoneShaker_2011\nHotWheels_DeoraII_2003\nHotWheels_TwinMill_2001\nLamborghini_FenomenoRReward_2027\nLamborghini_FenomenoRRewardRecycled_2027\nPorsche_911FlachbauRS_2026\nPorsche_911GT3SCReward_2027\nPorsche_911GT3SCRewardRecycled_2027\n```\n\nStaged on the CDN \u2014 not a store release. No date is promised."
+   ],
+   "images": []
+  },
+  {
+   "key": "legends-scrub-36114",
+   "parts": [
+    "# \ud83d\udc40 Four Legends Cars Shown \u2014 Then Hidden\n\nThe 6.9.0 OTA 1 staging put **four new LP Classics in the Legends Forever showroom** (db36092) \u2014 then NM pulled them back out a few hours later (db36114, showroom 11 \u2192 7). We caught the window.\n\n```\nChevrolet_CamaroZ28LPClassic_1972\nPlymouth_GTXLPClassic_1970\nPontiac_FirebirdTransAMLPClassic_1986\nRenault_5TurboLPClassic_1982\n```\n\nAll four already have named LP Classic liveries in the game libraries (found Dec 8) \u2014 the cars are prepped, they're just not on the floor yet. Same showroom setup as the Charger R/T LP, C2 Stingray LP Classic, and Skyline 2000GT-R LP Classic that stayed.\n\nStaged on the CDN \u2014 not a store release. No date is promised.\n\nHappy Modding!"
+   ],
+   "images": []
+  },
+  {
+   "key": "new-branch-6-9-2-release-36118",
+   "parts": [
+    "# \ud83c\udf3f New Branch Staged \u2014 6_9_2_Release\n\n**6_9_2_Release** has appeared on the CDN, first seen at **db 36118**.\n\n\u2022 Product version: **6.9.2**\n\u2022 Assets: **24,465**\n\nStaged on the CDN \u2014 not a store release. No date is promised."
+   ],
+   "images": []
+  }
+ ],
+ "updated": "2026-12-11T14:55:55Z"
 }
