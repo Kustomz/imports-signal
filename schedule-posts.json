@@ -195,6 +195,12 @@
       "text": "# FLACHBAU LEGACY\n\nFebruary 3, 2027 – February 10, 2027\n\n60 races — prize car on completion\n\n__Prize Car:__\nPorsche 911 Flachbau RS (991.2)\n```\nPorsche_911FlachbauRS_2026\n```\n\n__Lock-In Cars (Slots 1-2):__\n```\nPorsche_911STReward_2024\nPorsche_911STRewardRecycled_2024\nPorsche_911TurboFlachbauC_1987\n```\n\nTwo eras of 911 clash for one prize — the slant-nose legend, reborn.\n\nHappy Modding!",
       "image": "images/flachbau.png",
       "channel": 1580930182544625714
+    },
+    {
+      "key": "hotwheels-core2",
+      "text": "# CURATOR'S COLLECTION — MUSCLE & MYTH\n\nFebruary 10, 2027 – February 20, 2027\n\n70 races — prize car on completion\n\n__Prize Car:__\nHot Wheels Ford Mustang GT\n```\nFord_HotWheelsMustangGT_2005\n```\n\n__Lock-In Cars (Slot 1):__\n```\nAstonMartin_DBSGTZagato_2020\nAstonMartin_DBSSuperleggeraRewardRecycled_2019\nAstonMartin_DBSSuperleggeraReward_2019\nAstonMartin_DBSVolanteReward_2020\nAstonMartin_DBSVolanteRewardRecycled_2020\nPorsche_Manthey911GT3RSReward_2024\nPorsche_Manthey911GT3RSRewardRecycled_2024\nPorsche_911TurboSRewardRecycled_2026\nPorsche_911TurboSReward_2026\nAstonMartin_ValourReward_2024\nAstonMartin_Valour_2024\nAstonMartin_ValourRewardRecycled_2024\nKTM_XBowRReward_2011\nKTM_XBowRRewardRecycled_2011\nPininfarina_BattistaReward_2022\nPininfarina_BattistaNinoFarina_2023\nPininfarina_Battista_2020\nPininfarina_BattistaRewardRecycled_2022\nRAM_1500TRX_2021\nFord_GTReward_2017\nFord_GTHeritageEdition_2017\nFord_GTRewardRecycled66_2017\nFord_GTRewardRecycled_2017\nFord_GTDaytonaHeritageEdition_2021\n```\n\n__Lock-In Cars (Slots 2-5):__\n```\nMercedesBenz_CLKGTR_1999\nAstonMartin_VulcanReward_2016\nAstonMartin_VulcanRewardGold_2016\nAstonMartin_VulcanRewardRecycled_2016\nFSD_ConceptCar_2027\nHotWheels_DeoraII_2003\n```\n\nThe Deora II is the prize in the CATCHING WAVES ShowDown running with this event.\n\nHappy Modding!",
+      "image": "images/hotwheels-core2.png",
+      "channel": 1580930182544625714
     }
   ]
 }
