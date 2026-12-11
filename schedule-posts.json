@@ -189,6 +189,12 @@
       "text": "# TOURNAMENT 285\n\nJanuary 30, 2027 – February 2, 2027\n\n__Cars:__\nAudi RS 7 Sportback (Gold Star)\n```\nAudi_RS7SportbackRewardRecycled_2020\n```\nAudi RS e-tron GT (Gold Star)\n```\nAudi_RSetronGTRewardRecycled_2022\n```\nKTM X-BOW R (Gold Star)\n```\nKTM_XBowRRewardRecycled_2011\n```\nVUHL 05RR (Gold Star)\n```\nVUHL_05RRRewardRecycled_2019\n```\nFerrari FXX K\n```\nFerrari_FXXKReward_2014\n```\nFerrari FXX K Evo (Gold Star)\n```\nFerrari_FXXKEvo_2018\n```\n\nHappy Modding!",
       "image": "images/tournament-285.png",
       "channel": 1577751274844328048
+    },
+    {
+      "key": "flachbau-legacy",
+      "text": "# FLACHBAU LEGACY\n\nFebruary 3, 2027 – February 10, 2027\n\n60 races — prize car on completion\n\n__Prize Car:__\nPorsche 911 Flachbau RS (991.2)\n```\nPorsche_911FlachbauRS_2026\n```\n\n__Lock-In Cars (Slots 1-2):__\n```\nPorsche_911STReward_2024\nPorsche_911STRewardRecycled_2024\nPorsche_911TurboFlachbauC_1987\n```\n\nTwo eras of 911 clash for one prize — the slant-nose legend, reborn.\n\nHappy Modding!",
+      "image": "images/flachbau.png",
+      "channel": 1580930182544625714
     }
   ]
 }
