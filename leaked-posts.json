@@ -28,7 +28,14 @@
     "# \ud83c\udfc6 Jerrys Vault Finale Sd (db 35826)\n\n8 data change(s) in the event config in total.\n\nStaged on the CDN \u2014 not a store release. No date is promised."
    ],
    "images": []
+  },
+  {
+   "key": "new-branch-6-9-0-release-ota-1-36092",
+   "parts": [
+    "# \ud83c\udf3f New Branch Staged \u2014 6_9_0_Release_OTA_1\n\n**6_9_0_Release_OTA_1** has appeared on the CDN, first seen at **db 36092**.\n\n\u2022 Product version: **6.9.81**\n\u2022 Assets: **24,465**\n\nDiffed against its parent line **6_9_0_Release** (db 35927).\n\nStaged on the CDN \u2014 not a store release. No date is promised."
+   ],
+   "images": []
   }
  ],
- "updated": "2026-12-04T12:25:57Z"
+ "updated": "2026-12-11T10:45:02Z"
 }
