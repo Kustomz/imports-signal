@@ -221,8 +221,8 @@
       "channel": 1580930182544625714
     },
     {
-      "key": "spam-ban-warning",
-      "text": "⚠️ **WARNING - DO NOT MESSAGE IN THIS CHANNEL** ⚠️\nThis channel is a trap for spammers. Anyone who sends a message in this channel will be instantly banned from the server.\nIf you are a real person and were banned by mistake, please contact the server owner via DM to have your ban revoked.\nDo not test this. You have been warned.",
+      "key": "spam-ban-warning-v2",
+      "text": "⚠️ **WARNING - DO NOT MESSAGE IN THIS CHANNEL** ⚠️\nThis channel is a trap for spammers. Anyone who sends a message in this channel will be instantly banned from the server.\nIf you are a real person and were banned by mistake, please contact iamkustomz via DM to have your ban revoked.\nDo not test this. You have been warned.",
       "channel": 1521019735033122898
     }
   ]
