@@ -229,6 +229,11 @@
       "key": "spam-ban-warning-v3",
       "text": "⚠️ Warning ⚠️\nAnyone who sends any type of message here will be instantly banned from server and will have to contact @iamkustomz via dm to revoke ban.",
       "channel": 1521019735033122898
+    },
+    {
+      "key": "spam-ban-warning-v4",
+      "text": "⚠️ Warning ⚠️\nAnyone who sends any type of message here will be instantly banned from server and will have to contact {owner_mention} via dm to revoke ban.",
+      "channel": 1521019735033122898
     }
   ]
 }
