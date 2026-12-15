@@ -1,239 +1,245 @@
 {
-  "kind": "csr2-schedule-posts",
-  "posts": [
-    {
-      "key": "season-272-v3",
-      "text": "**Season 272**: November 19, 2026 – December 03, 2026\n\n• PC: Bentley Supersports\n`Bentley_SupersportsReward_2026`\n`Bentley_SupersportsRewardRecycled_2026`\n• MS: Zacoe Lamborghini Temerario\n`Lamborghini_ZacoeTemerarioReward_2024`\n`Lamborghini_ZacoeTemerarioRewardRecycled_2024`",
-      "image": "images/season-272.png"
-    },
-    {
-      "key": "season-273-v3",
-      "text": "**Season 273**: December 03, 2026 – December 17, 2026\n\n• PC: Audi RS 3 Sportback performance edition\n`Audi_RS3SportbackReward_2023`\n`Audi_RS3SportbackRewardRecycled_2023`\n• MS: Ram 1500 SRT® TRX\n`RAM_SRT1500TRXReward_2026`\n`RAM_SRT1500TRXRewardRecycled_2026`",
-      "image": "images/season-273.png"
-    },
-    {
-      "key": "season-274-v3",
-      "text": "**Season 274**: December 17, 2026 – December 31, 2026\n\n• PC: Varis Honda S2000 'Dark Panther'\n`Honda_VarisS2000Reward_2005`\n`Honda_VarisS2000RewardRecycled_2005`\n• MS: Pagani Utopia Roadster\n`Pagani_UtopiaRoadsterReward_2024`\n`Pagani_UtopiaRoadsterRewardRecycled_2024`",
-      "image": "images/season-274.png"
-    },
-    {
-      "key": "tournament-282",
-      "text": "# TOURNAMENT 282\n\nDecember 19, 2026 – December 22, 2026\n\n__Cars:__\nHennessey Camaro Exorcist (Gold Star)\n```\nHennessey_CamaroExorcistRewardRecycled_2017\n```\nHennessey Venom GT Spyder (Gold Star)\n```\nHennessey_VenomGTSpyderRewardRecycled_2016\n```\nMcLaren 720S (Gold Star)\n```\nMcLaren_P14CoupeRewardRecycled_2017\n```\nMcLaren 570S\n```\nMcLaren_570S_2016\n```\nPorsche RWB 993 Rotana\n```\nPorsche_RWB993Rotana_1993\n```\nNissan LB Super Silhouette Silvia S15\n```\nNissan_LBSuperSilhouetteSilviaS15_1999\n```\n\nHappy Modding!",
-      "image": "images/tournament-282.png",
-      "channel": 1577751274844328048
-    },
-    {
-      "key": "tournament-282-final",
-      "text": "# TOURNAMENT 282\n\nDecember 19, 2026 – December 22, 2026\n\n__Cars:__\nHennessey Camaro Exorcist (Gold Star)\n```\nHennessey_CamaroExorcistRewardRecycled_2017\n```\nHennessey Venom GT Spyder (Gold Star)\n```\nHennessey_VenomGTSpyderRewardRecycled_2016\n```\nMcLaren 720S (Gold Star)\n```\nMcLaren_P14CoupeRewardRecycled_2017\n```\nMcLaren 570S\n```\nMcLaren_570S_2016\n```\nPorsche RWB 993 Rotana\n```\nPorsche_RWB993Rotana_1993\n```\nNissan LB Super Silhouette Silvia S15\n```\nNissan_LBSuperSilhouetteSilviaS15_1999\n```\n\nHappy Modding!",
-      "image": "images/tournament-282-final.png",
-      "channel": 1577751274844328048
-    },
-    {
-      "key": "grand-tour-s5",
-      "text": "# GRAND TOUR SEASON 5 — ITALY\n\nDecember 17, 2026 – February 11, 2027\n\n__Main Prize:__\nLamborghini Gallardo LP 570-4 Superleggera\n```\nLamborghini_GallardoSuperleggera_2011\n```\n12 card sets — Milan After Dark to Superleggera Finale\n\nHappy Modding!",
-      "image": "images/grand-tour-s5.png",
-      "channel": 1580906543384232059
-    },
-    {
-      "key": "holiday-pursuit",
-      "text": "# THE HOLIDAY PURSUIT\n\nDecember 22, 2026 – December 31, 2026\n\n100 races — prize car at 70 wins\n\n__Prize Car (70 wins):__\nNilu27 NILU SUMAC RED\n```\nNilu27_NILUSUMAC_2025\n```\n\n__Lock-In Cars (Slots 1-5):__\nLB Lamborghini Aventador Coupé\n```\nLamborghini_LBAventadorLP7004Reward_2011\nLamborghini_LBAventadorLP7004RewardGold_2011\nLamborghini_LBAventadorLP7004RewardRecycled_2011\nLamborghini_LBAventadorLP7004RewardVIP_2011\n```\nLB Silhouette Mazda RX-7\n```\nMazda_LBSuperSilhouetteRX7_1993\nMazda_LBSuperSilhouetteRX7SE_1993\n```\nABT Audi RS7-R\n```\nAudi_ABTRS7RReward_2020\nAudi_ABTRS7RRewardRecycled_2020\n```\nZenvo Aurora Tur\n```\nZenvo_AuroraTur_2024\nZenvo_AuroraTurReward_2024\nZenvo_AuroraTurRewardRecycled_2024\n```\nAston Martin DBR22\n```\nAstonMartin_DBR22_2023\n```\n\nHappy Modding!",
-      "image": "images/holiday-pursuit.png",
-      "channel": 1580930182544625714
-    },
-    {
-      "key": "skyborne-sprint",
-      "text": "# SKYBORNE SPRINT\n\nDecember 24, 2026 – December 31, 2026\n\n60 races — prize car at 60 wins\n\n__Prize Car (60 wins):__\nCzinger 21C HDF\n```\nCzinger_21C_2021\n```\n\n__Lock-In Cars — Slot 1:__\nPorsche 718 Boxster S\n```\nPorsche_718BoxsterS_2017\n```\n2017 Honda Civic Type R\n```\nHonda_CivicTypeR_2017\n```\nVolkswagen Golf GTI Rocket Bunny\n```\nVolkswagen_RocketBunnyGolfGTI_2014\n```\nLotus Exige LF1\n```\nLotus_ExigeLF1_2014\n```\nArk Performance Hyundai Veloster\n```\nHyundai_VelosterTurboRSpecARK_2014\n```\nAlpine A110\n```\nAlpine_A110_2018\n```\nMINI John Cooper Works GP\n```\nMini_CooperJCWGP_2020\n```\nRocket Bunny Mazda MX-5 Miata\n```\nMazda_PandeMMX5_2016\n```\n2014 BMW M235i Coupé\n```\nBMW_M235iCoupe_2014\n```\nFord F-150 SVT Raptor\n```\nFord_F150SVTRaptor_2014\n```\nAudi RS 5 Coupé\n```\nAudi_RS5Coupe_2014\n```\nDodge Challenger SRT Hellcat\n```\nDodge_ChallengerSRTHellcat_2015\nDodge_ChallengerSRTHellcatReward_2015\nDodge_ChallengerSRTHellcatRewardRecycled_2015\n```\nHyundai Elantra N\n```\nHyundai_ElantraNReward_2022\nHyundai_ElantraNRewardRecycled_2022\n```\n\n__Lock-In Cars — Slots 2 & 3:__\nChevrolet Corvette C7.R\n```\nChevrolet_CorvetteC7REditionReward_2015\nChevrolet_CorvetteC7REditionRewardRecycled_2015\n```\nDodge Viper ACR\n```\nDodge_ViperACRReward_2016\nDodge_ViperACRRewardRecycled_2016\n```\n\nHappy Modding!",
-      "image": "images/skyborne-sprint.png",
-      "channel": 1577755977942441994
-    },
-    {
-      "key": "showdown275-elite",
-      "text": "# Elite Showdown - Season 275\n\n__Shift patterns:__\nToyota GR Yaris TNR - <n.A.>\nLamborghini Huracan Coupe (Gold Star) - <https://www.youtube.com/watch?v=B7Sy0j3UagY>\nShelby Cobra Daytona Coupe (Purple Star) - <n.A.>\nPlymouth Superbird - <https://www.youtube.com/watch?v=j-iLkecMpe8>\nFerrari Amalfi (Gold Star) (Prize car) - <n.A.>\n\nHappy Racing!",
-      "image": "images/showdown275-elite.png",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "showdown275-championship",
-      "text": "# Championship Showdown - Season 275\n\n__Shift patterns:__\nPagani Utopia Roadster (Purple Star) - <n.A.>\nPagani Utopia Roadster (Gold Star) - <n.A.>\nFerrari Amalfi (Gold Star) - <n.A.>\nLamborghini LB Silhouette Works Murcielago (Purple Star) - <https://www.youtube.com/watch?v=A1GePxYbkAI>\nMcLaren Artura (Gold Star) - <https://www.youtube.com/watch?v=3vkA70YeAuY>\nFerrari Amalfi (Purple Star) - <n.A.>\nLamborghini LB Silhouette Works Murcielago (Gold Star) - <https://www.youtube.com/watch?v=A1GePxYbkAI&t=72s>\nMcLaren Artura (Purple Star) - <https://www.youtube.com/watch?v=z98uLZKDbw4>\n\nHappy Racing!",
-      "image": "images/showdown275-championship.png",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "tournament-283",
-      "text": "# TOURNAMENT 283\n\nJanuary 2, 2027 – January 5, 2027\n\n__Cars:__\nNissan Z NISMO (RZ34) (Gold Star)\n```\nNissan_ZNISMORewardRecycled_2024\n```\nNissan GT-R NISMO GT3\n```\nNissan_GTRNISMOGT3_2015\n```\nChevrolet COPO Camaro (Gold Star)\n```\nChevrolet_COPOCamaroRewardRecycled_2019\n```\nDodge Challenger SRT Demon HPE1200 (Gold Star)\n```\nDodge_HPE1200DemonGold_2018\n```\nFord Mustang \"10th Anniversary Edition RTR\" Spec 5\n```\nFord_MustangRTRSPEC5_2019\n```\n2018 Ford Mustang GT\n```\nFord_MustangGTFastbackTNR_2018\n```\n\nHappy Modding!",
-      "image": "images/tournament-283.png",
-      "channel": 1577751274844328048
-    },
-    {
-      "key": "showdown275-elite-v2",
-      "text": "# Elite Showdown - Season 275\n\n__Shift patterns:__\nToyota GR Yaris TNR - <n.A.>\nLamborghini Huracan Coupe (Gold Star) - <https://www.youtube.com/watch?v=B7Sy0j3UagY>\nShelby Cobra Daytona Coupe (Purple Star) - <n.A.>\nPlymouth Superbird - <https://www.youtube.com/watch?v=j-iLkecMpe8>\nFerrari Amalfi (Gold Star) (Prize car) - <n.A.>\n\nHappy Modding!",
-      "image": "images/showdown275-elite.png",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "showdown275-championship-v2",
-      "text": "# Championship Showdown - Season 275\n\n__Shift patterns:__\nPagani Utopia Roadster (Purple Star) - <n.A.>\nPagani Utopia Roadster (Gold Star) - <n.A.>\nFerrari Amalfi (Gold Star) - <n.A.>\nLamborghini LB Silhouette Works Murcielago (Purple Star) - <https://www.youtube.com/watch?v=A1GePxYbkAI>\nMcLaren Artura (Gold Star) - <https://www.youtube.com/watch?v=3vkA70YeAuY>\nFerrari Amalfi (Purple Star) - <n.A.>\nLamborghini LB Silhouette Works Murcielago (Gold Star) - <https://www.youtube.com/watch?v=A1GePxYbkAI&t=72s>\nMcLaren Artura (Purple Star) - <https://www.youtube.com/watch?v=z98uLZKDbw4>\n\nHappy Modding!",
-      "image": "images/showdown275-championship.png",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "hotwheels-core1",
-      "text": "# CURATOR'S COLLECTION — SKULL & CHROME\n\nJanuary 6, 2027 – January 16, 2027\n\n70 races — prize car on completion\n\n__Prize Car:__\nHot Wheels Bone Shaker\n```\nHotWheels_BoneShaker_2011\n```\n\n__Lock-In Cars (Slot 1):__\n```\nAstonMartin_DBSGTZagato_2020\nAstonMartin_DBSSuperleggeraRewardRecycled_2019\nAstonMartin_DBSSuperleggeraReward_2019\nAstonMartin_DBSVolanteReward_2020\nAstonMartin_DBSVolanteRewardRecycled_2020\nPorsche_Manthey911GT3RSReward_2024\nPorsche_Manthey911GT3RSRewardRecycled_2024\nPorsche_911TurboSRewardRecycled_2026\nPorsche_911TurboSReward_2026\nAstonMartin_ValourReward_2024\nAstonMartin_Valour_2024\nAstonMartin_ValourRewardRecycled_2024\nKTM_XBowRReward_2011\nKTM_XBowRRewardRecycled_2011\nPininfarina_BattistaReward_2022\nPininfarina_BattistaNinoFarina_2023\nPininfarina_Battista_2020\nPininfarina_BattistaRewardRecycled_2022\nRAM_1500TRX_2021\nFord_GTReward_2017\nFord_GTHeritageEdition_2017\nFord_GTRewardRecycled66_2017\nFord_GTRewardRecycled_2017\nFord_GTDaytonaHeritageEdition_2021\n```\n\n__Lock-In Cars (Slots 2-5):__\n```\nFord_MustangMachE1400_2021\nLamborghini_Veneno_2013\nLamborghini_VenenoGold_2013\nPagani_HuayraR_2021\nHotWheels_TwinMill_2001\n```\n\nThe Twin Mill is the prize in the THE TWIN THREAT ShowDown running with this event.\n\nHappy Modding!",
-      "image": "images/hotwheels-core1.png",
-      "channel": 1580930182544625714
-    },
-    {
-      "key": "forged-fury",
-      "text": "# FORGED FURY\n\nDecember 30, 2026 – January 6, 2027\n\n60 races — prize car on completion\n\n__Prize Car:__\nWeaver Customs Chevrolet Pick-Up 3100 'The One'\n```\nChevrolet_WeaverCustoms3100_1956\n```\n\n__Lock-In Cars (Slots 1-2):__\n```\nPlymouth_WeaverCustomsCudaTorcReward_2016\nPlymouth_WeaverCustomsCudaTorcRewardRecycled_2016\nPlymouth_WeaverCustomsCudaTorcReward4thJuly_2016\nChevrolet_WeaverCamaro_1969\n```\n\nRex runs a Rimac Nevera R in the showcase races — opponent only, not a lock-in.\n\nHappy Modding!",
-      "image": "images/forged-fury.png",
-      "channel": 1580930182544625714
-    },
-    {
-      "key": "twin-threat",
-      "text": "# Showdown - Hot Wheels · THE TWIN THREAT\n\n__Shift patterns:__\nFord Mustang Mach-E 1400 - <https://www.youtube.com/watch?v=8O-Zk9zku9I>\nLamborghini Veneno (Gold Star) - <https://www.youtube.com/watch?v=xQYk0R_t40M>\nLamborghini Veneno (Purple Star) - <https://www.youtube.com/watch?v=w5sOV6i01a0>\nPagani Huayra R - <https://www.youtube.com/watch?v=H0NAJoZ-B8g>\n2017 Ford GT (Purple Star) - <https://www.youtube.com/watch?v=heDYYchE0Bc>\n2019 Ford GT \"Heritage Edition\" - <https://www.youtube.com/watch?v=FzdiMln8g-g>\n2017 Ford GT '66 Heritage Edition (Gold Star) - <https://www.youtube.com/watch?v=uWc19ZV1RF8>\n2017 Ford GT (Gold Star) - <https://www.youtube.com/watch?v=sC4hYtbhNrY>\nKTM X-BOW R (Purple Star) - <https://www.youtube.com/watch?v=vEL6soFNGio>\nKTM X-BOW R (Gold Star) - <https://www.youtube.com/watch?v=qfbtRT2G25c>\nPorsche Manthey 911 GT3 RS (992.1) (Purple Star) - <https://www.youtube.com/watch?v=wFopl06gzQc>\nPorsche Manthey 911 GT3 RS (992.1) (Gold Star) - <https://www.youtube.com/watch?v=j2kClM-h2WI>\nHot Wheels Twin Mill (Prize car) - <n.A.>\n\nHappy Modding!",
-      "image": "images/twin-threat.png",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "showdown276-elite",
-      "text": "# Elite Showdown - Season 276\n\n__Shift patterns:__\nToyota GR Yaris TNR - <n.A.>\nChevrolet Corvette Stingray (Gold Star) - <https://www.youtube.com/watch?v=iewUCy7AcAI>\nPorsche 911 R (Gold Star) - <https://www.youtube.com/watch?v=PslUus9v1ZQ>\nPorsche Carrera GT - <https://www.youtube.com/watch?v=EIXscgzmB2I>\nFord Mustang Dark Horse SC (Gold Star) (Prize car) - <https://www.youtube.com/watch?v=sKYEclShjvQ>\n\nHappy Modding!",
-      "image": "images/showdown276-elite.png",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "showdown276-championship",
-      "text": "# Championship Showdown - Season 276\n\n__Shift patterns:__\nMaserati GranTurismo Trofeo (Purple Star) - <n.A.>\nMaserati GranTurismo Trofeo (Gold Star) - <n.A.>\nFord Mustang Dark Horse SC (Gold Star) - <https://www.youtube.com/watch?v=sKYEclShjvQ>\nHonda Varis S2000 'Dark Pather' (Purple Star) - <https://www.youtube.com/watch?v=CYuVTn-WiFA>\nMcLaren Vorsteiner 570-VX (Gold Star) - <https://www.youtube.com/watch?v=NqrxpqhRnJc>\nFord Mustang Dark Horse SC (Purple Star) - <https://www.youtube.com/watch?v=aXTK5d5QGho>\nHonda Varis S2000 'Dark Pather' (Gold Star) - <https://www.youtube.com/watch?v=-aNsZ1VnEPM>\nMcLaren Vorsteiner 570-VX (Purple Star) - <https://www.youtube.com/watch?v=AvTEGqY0tRw>\n\nHappy Modding!",
-      "image": "images/showdown276-championship.png",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "tournament-284",
-      "text": "# TOURNAMENT 284\n\nJanuary 16, 2027 – January 19, 2027\n\n__Cars:__\nNoble M500\n```\nNoble_M500_2022\n```\nUltima RS Gold (Gold Star)\n```\nUltima_RSGold_2020\n```\nPorsche 911 GT2 RS Clubsport (991)\n```\nPorsche_911GT2RSClubSportSalzburg_2019\n```\nPorsche 918 Spyder Weissach Package (Gold Star)\n```\nPorsche_918SpyderGold_2015\n```\nMercedes-Benz CLK-GTR\n```\nMercedesBenz_CLKGTR_1999\n```\nPorsche 911 GT1 Straßenversion\n```\nPorsche_911GT1StraBenversion_1996\n```\n\nHappy Modding!",
-      "image": "images/tournament-284.png",
-      "channel": 1577751274844328048
-    },
-    {
-      "key": "six-brawn",
-      "text": "# SIX: BRAWN\n\nJanuary 16, 2027 – January 24, 2027\n\n60 races — prize car on completion\n\n__Prize Car:__\nDodge Charger Super Bee\n```\nDodge_ChargerSuperBee_2027\n```\n\n__Lock-In Cars (Slots 1-2):__\n```\nDodge_ChargerSixpackReward_2025\nDodge_ChargerSixpackRewardRecycled_2025\nBuick_GNX_1987\n```\n\nSix cylinders per beast. Zero mercy. GNX brings the legend; Charger Scat Pack brings the modern muscle.\n\nHappy Modding!",
-      "image": "images/six-brawn.png",
-      "channel": 1580930182544625714
-    },
-    {
-      "key": "fnf-challengers-run-v",
-      "text": "# CREW'S CODE: CHALLENGER'S RUN V\n\nJanuary 23, 2027 – February 5, 2027\n\n60 races — prize car on completion\n\n__Prize Car:__\nDom Toretto's Dodge Charger R/T 'Tantrum'\n```\nDodge_ChargerTantrumF9_1970\n```\n\n__Lock-In Cars (Slots 1-3):__\n```\nToyota_GRSupraF9_2020\nMercedesAMG_GTSF8_2015\nHonda_S2000F1_2001\nHonda_S2000F2_2001\n```\n\nNeed a wildly fast ride for Chapter V? Defeat Dana and claim the Tantrum.\n\nHappy Modding!",
-      "image": "images/fnf-challengers-run-v.png",
-      "channel": 1580930182544625714
-    },
-    {
-      "key": "hypercar-sanctum-flash",
-      "text": "# HYPERCAR SANCTUM: FLASH\n\nJanuary 23, 2027 – January 31, 2027\n\n30 races, Route 66 Night — one car, one slot. This is a Flash event: no prize car at the finish. Acquire the Fenomeno, lock it in, and race it for parts.\n\n__Flash Car:__\nLamborghini Fenomeno\n```\nLamborghini_Fenomeno_2026\n```\n\nRaces 1-3 are showcase drives in the Fenomeno. Races 4-30 need your own locked in.\n\n__Milestones:__\n$1,250,000 · 675 Gold · Fenomeno fusions · Stage 6 parts at 15 and 25 wins · 10 Gold Keys at 30 wins\n\nBase Fenomeno only — the Fenomeno R and Roadster are not in this one.\n\nHappy Modding!",
-      "image": "images/hypercar-sanctum.png",
-      "channel": 1580930182544625714
-    },
-    {
-      "key": "fnf-chapter-v",
-      "text": "# CREW'S CODE: CHAPTER V: UNSTOPPABLE\n\nJanuary 25, 2027 – February 4, 2027\n\n70 races — prize car on completion\n\n__Prize Car:__\nRoman's Pontiac Fiero\n```\nPontiac_FieroF9_1986\n```\n\n__Lock-In Cars:__\nSlot 1:\n```\nJaguar_FTypeRCoupeF8_2016\nDodge_ChargerTantrumF9_1970\n```\nSlot 2:\n```\nNissan_SkylineGTRR34F2_1999\nFnF_FlipCar_2013\n```\nSlots 3-5 (unique cars, one each):\n```\nNoble_M600F9_2017\nDodge_ChargerRTF4_1970\nChevrolet_CorvetteGrandSportF5_1966\n```\n\nPush your engineering to the extreme, outrun the best, and park Roman's Pontiac Fiero in your garage. Yes, the rocket comes with it. Victory Lap V unlocks when you finish.\n\nHappy Modding!",
-      "image": "images/fnf-chapter-v.png",
-      "channel": 1580930182544625714
-    },
-    {
-      "key": "fnf-sd5-unstoppable",
-      "text": "# Showdown - FNF 2026 · CHAPTER V: UNSTOPPABLE (SD 5)\n\n__Shift patterns:__\nTej's Mercedes-AMG GT S - <https://www.youtube.com/watch?v=ebTkdOA6upI>\nJohnny Tran's Veilside Honda S2000 - <https://www.youtube.com/watch?v=D2HBcQC7nBo>\nHan's Toyota GR Supra - <https://www.youtube.com/watch?v=x5ok1jFDIUU>\nDeckard Shaw's Jaguar F-TYPE - <https://www.youtube.com/watch?v=bQIIGR57Zqo>\nBrian's C-WEST Nissan Skyline GT-R (BNR34) - <n.A.>\nDom Toretto's Dodge Charger R/T 'Tantrum' - <https://www.youtube.com/watch?v=LZb8x-sXl7w>\nSuki's Veilside Honda S2000 - <https://www.youtube.com/watch?v=R73JIgmHa20>\nMagdalene Shaw's Noble M600 (Prize car) - <https://www.youtube.com/watch?v=wWJyttoC89g>\n\nHappy Modding!",
-      "image": "images/fnf-sd5-unstoppable.png",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "showdown277-elite",
-      "text": "# Elite Showdown - Season 277\n\n__Shift patterns:__\nToyota GR Yaris TNR - <n.A.>\nJeep Grand Cherokee Trackhawk (BilletSilver) - <https://www.youtube.com/watch?v=Tm4TdqFiEqE>\nNissan Rocket Bunny Silvia S15 (Astral) - <https://www.youtube.com/watch?v=ng6om2Ef3AI>\nBugatti EB110 Super Sport - <https://www.youtube.com/watch?v=FvLfoCR_rCg>\nMercedes AMG CLE 53 Coupe (Gold Star) (Prize car) - <n.A.>\n\nHappy Modding!",
-      "image": "images/showdown277-elite.png",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "showdown277-championship",
-      "text": "# Championship Showdown - Season 277\n\n__Shift patterns:__\nLamborghini Fenomeno Roadster (Gold Star) - <n.A.>\nLamborghini Fenomeno Roadster (Purple Star) - <n.A.>\nMercedes AMG CLE 53 Coupe (Gold Star) - <n.A.>\nLotus Evija (Purple Star) - <https://www.youtube.com/watch?v=qaSpWS1Xd1E>\nNissan 2024 GT-R NISMO (R35) Japan Spec (Gold Star) - <https://www.youtube.com/watch?v=AlzTddyMZS8>\nMercedes AMG CLE 53 Coupe (Purple Star) - <n.A.>\nLotus Evija (Gold Star) - <https://www.youtube.com/watch?v=qaSpWS1Xd1E&t=73s>\nNissan 2024 GT-R NISMO (R35) Japan Spec (Purple Star) - <https://www.youtube.com/watch?v=yyQvRpGVmrw>\n\nHappy Modding!",
-      "image": "images/showdown277-championship.png",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "catching-waves",
-      "text": "# Showdown - Hot Wheels · CATCHING WAVES\n\n__Shift patterns:__\nMercedes-Benz CLK-GTR - <https://www.youtube.com/watch?v=l9OmrWbWatg>\nAston Martin Vulcan (Gold Star) - <https://www.youtube.com/watch?v=JiBAFDg0Y_M>\nAston Martin Vulcan AMR Pro (AstonMartin_VulcanRewardGold_2016) - <https://www.youtube.com/watch?v=PBlusJ5n0-Y>\nAston Martin Vulcan AMR Pro (AstonMartin_VulcanReward_2016) - <https://www.youtube.com/watch?v=7fEvM_A5b58>\nFSD FrankNStein - <https://www.youtube.com/watch?v=7GLXSsfp_aA>\n2017 Ford GT (Purple Star) - <https://www.youtube.com/watch?v=heDYYchE0Bc>\n2019 Ford GT \"Heritage Edition\" - <https://www.youtube.com/watch?v=FzdiMln8g-g>\n2017 Ford GT '66 Heritage Edition (Gold Star) - <https://www.youtube.com/watch?v=uWc19ZV1RF8>\n2017 Ford GT (Gold Star) - <https://www.youtube.com/watch?v=sC4hYtbhNrY>\nKTM X-BOW R (Purple Star) - <https://www.youtube.com/watch?v=vEL6soFNGio>\nKTM X-BOW R (Gold Star) - <https://www.youtube.com/watch?v=qfbtRT2G25c>\nPorsche Manthey 911 GT3 RS (992.1) (Purple Star) - <https://www.youtube.com/watch?v=wFopl06gzQc>\nPorsche Manthey 911 GT3 RS (992.1) (Gold Star) - <https://www.youtube.com/watch?v=j2kClM-h2WI>\nHot Wheels Deora II (Prize car) - <n.A.>\n\nHappy Modding!",
-      "image": "images/catching-waves.png",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "showdown278-elite",
-      "text": "# Elite Showdown - Season 278\n\n__Shift patterns:__\nAston Martin Vantage (Gold Star) - <https://www.youtube.com/watch?v=L2XrNR2Unyg>\nChevrolet Corvette Stingray (Gold Star) - <https://www.youtube.com/watch?v=iewUCy7AcAI>\nBMW VARIS M4 GTS (Gold Star) - <https://www.youtube.com/watch?v=rLrcn2gbT9A>\nPlymouth HEMI Cuda - <https://www.youtube.com/watch?v=jFaXUSSz3Nk>\nBentley Supersports (Gold Star) (Prize car) - <https://www.youtube.com/watch?v=2x0JpWYwGcE>\n\nHappy Modding!",
-      "image": "images/showdown278-elite.png",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "showdown278-championship",
-      "text": "# Championship Showdown - Season 278\n\n__Shift patterns:__\nAudi RS 5 Avant (Purple Star) - <n.A.>\nAudi RS 5 Avant (Gold Star) - <n.A.>\nBentley Supersports (Gold Star) - <https://www.youtube.com/watch?v=2x0JpWYwGcE>\nPorsche 911 Targa 4S Heritage (992) (Purple Star) - <https://www.youtube.com/watch?v=OGlaRDpwULM>\nHonda AIMGAIN GT NSX (BerlinaBlack) (Gold Star) - <https://www.youtube.com/watch?v=wUpcItuYPtw>\nBentley Supersports (Purple Star) - <https://www.youtube.com/watch?v=em6s_JNb-g8>\nPorsche 911 Targa 4S Heritage (992) (Black) (Gold Star) - <https://www.youtube.com/watch?v=CPaUNkKW1UU>\nHonda AIMGAIN GT NSX (Purple Star) - <https://www.youtube.com/watch?v=odUcL3pa7-Q>\n\nHappy Modding!",
-      "image": "images/showdown278-championship.png",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "vault-finale-echoes-1",
-      "text": "# Showdown - Jerry's Vault · #141 ECHOES OF FREEDOM (1/2)\n\n__Shift patterns:__\nMazda RX-7 Rocket Bunny (Purple Star) `Mazda_RX7Reward_1993` - <https://www.youtube.com/watch?v=UeexWwIsKO0>\nMazda RX-7 Rocket Bunny (Gold Star) `Mazda_RX7RewardRecycled_1993` - <https://www.youtube.com/watch?v=HbF_UHq5Euc>\nNissan Silvia (S15) Rocket Bunny `Nissan_SilviaS15RocketBunny_1999` - <https://www.youtube.com/watch?v=ng6om2Ef3AI>\nPorsche 911 RWB (993) (Purple Star) `Porsche_RWB993Reward_1993` - <https://www.youtube.com/watch?v=djCDUJjNQ4w>\nPorsche 911 RWB (993) (Gold Star) `Porsche_RWB993RewardRecycled_1993` - <https://www.youtube.com/watch?v=FnDWSI4gfR8>\nMazda RX-7 (Tuner Stars) `Mazda_RX7TNR_1993` - <https://www.youtube.com/watch?v=cUJTOY3l51o>\nLB Works Honda NSX-R (Purple Star) `Honda_NSXLBWorksReward_1992` - <https://www.youtube.com/watch?v=MQ9x3yi60TY>\nLB Works Honda NSX-R (Gold Star) `Honda_NSXLBWorksRewardRecycled_1992` - <https://www.youtube.com/watch?v=MQ9x3yi60TY&t=72s>\nPandem Nissan Skyline GT-R (BCNR33) (Purple Star) `Nissan_PandeMGTRR33Reward_1995` - <https://www.youtube.com/watch?v=wBqdJoqnR90>\nPandem Nissan Skyline GT-R (BCNR33) (Gold Star) `Nissan_PandeMGTRR33RewardRecycled_1995` - <https://www.youtube.com/watch?v=TGkqaeJgqL4>\nLB Silhouette Mazda RX-7 `Mazda_LBSuperSilhouetteRX7_1993` - <https://www.youtube.com/watch?v=mN-s8aEoPM0>\nHoonigan RWB Porsche 911 Turbo `Porsche_RWB911Turbo_1991` - <https://www.youtube.com/watch?v=gxZNcvqMlZk>\n1992 Honda NSX Type R (Tuner Stars) `Honda_NSXTNR_1992` - <https://www.youtube.com/watch?v=2_zws4UmSIY>\nPorsche 911 GT2 (993) `Porsche_911GT2_1993` - <https://www.youtube.com/watch?v=0-0FhEQfHFU>\nLamborghini Diablo SV `Lamborghini_DiabloSV_1997` - <https://www.youtube.com/watch?v=0hvHlLT8jpc>\nFerrari 512 TR `Ferrari_512TR_1991` - <https://www.youtube.com/watch?v=w2NNRMc7EA4>",
-      "image": "",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "vault-finale-echoes-2",
-      "text": "# Showdown - Jerry's Vault · #141 ECHOES OF FREEDOM (2/2 — continued)\n\n__Shift patterns (continued):__\nChevrolet Corvette (C4) ZR-1 `Chevrolet_CorvetteC4ZR1_1994` - <https://www.youtube.com/watch?v=yIOQxEUZAO8>\nDodge Viper GTS (SRII) `Dodge_ViperGTS_1996` - <https://www.youtube.com/watch?v=VJP819WvhLk>\nRWB Porsche 911 (F-Series) NARRO STYLE (Purple Star) `Porsche_911RWBReward_1972` - <https://www.youtube.com/watch?v=6-lVJgDzfgM>\nRWB Porsche 911 (F-Series) NARRO STYLE (Gold Star) `Porsche_911RWBRewardRecycled_1972` - <https://www.youtube.com/watch?v=ZwhkHH9G3vA>\nRocket Bunny Boss Aero Nissan 240SX (S14) (Purple Star) `Nissan_240SXRocketBunnyBossReward_1995` - <https://www.youtube.com/watch?v=d3C2aj9uSNY>\nRocket Bunny Boss Aero Nissan 240SX (S14) (Gold Star) `Nissan_240SXRocketBunnyBossRewardRecycled_1995` - <https://www.youtube.com/watch?v=tnVEr10pUyI>\nRWB Porsche 911 (964) (Purple Star) `Porsche_RWB964Reward_1991` - <https://www.youtube.com/watch?v=NfveHpgby4c>\nRWB Porsche 911 (964) (Gold Star) `Porsche_RWB964RewardRecycled_1991` - <https://www.youtube.com/watch?v=6dh4Kh8qLhU>\nMercedes-Benz CLK-GTR `MercedesBenz_CLKGTR_1999` - <https://www.youtube.com/watch?v=l9OmrWbWatg>\nAlfa Romeo 8C Spider (Purple Star) `AlfaRomeo_8CSpiderReward_2009` - <https://www.youtube.com/watch?v=BXhyk3QyX3Q>\nAlfa Romeo 8C Spider (Gold Star) `AlfaRomeo_8CSpiderRewardRecycled_2009` - <https://www.youtube.com/watch?v=Lb6aCeZ29Bs>\nPontiac Firebird Trans-Am WS6 (Prize car) `Pontiac_FirebirdTransAm_2002` - <n.A.>\n\nHappy Modding!",
-      "image": "images/vault-finale-echoes-of-freedom.png",
-      "channel": 1569733537295368343
-    },
-    {
-      "key": "tournament-285",
-      "text": "# TOURNAMENT 285\n\nJanuary 30, 2027 – February 2, 2027\n\n__Cars:__\nAudi RS 7 Sportback (Gold Star)\n```\nAudi_RS7SportbackRewardRecycled_2020\n```\nAudi RS e-tron GT (Gold Star)\n```\nAudi_RSetronGTRewardRecycled_2022\n```\nKTM X-BOW R (Gold Star)\n```\nKTM_XBowRRewardRecycled_2011\n```\nVUHL 05RR (Gold Star)\n```\nVUHL_05RRRewardRecycled_2019\n```\nFerrari FXX K\n```\nFerrari_FXXKReward_2014\n```\nFerrari FXX K Evo (Gold Star)\n```\nFerrari_FXXKEvo_2018\n```\n\nHappy Modding!",
-      "image": "images/tournament-285.png",
-      "channel": 1577751274844328048
-    },
-    {
-      "key": "flachbau-legacy",
-      "text": "# FLACHBAU LEGACY\n\nFebruary 3, 2027 – February 10, 2027\n\n60 races — prize car on completion\n\n__Prize Car:__\nPorsche 911 Flachbau RS (991.2)\n```\nPorsche_911FlachbauRS_2026\n```\n\n__Lock-In Cars (Slots 1-2):__\n```\nPorsche_911STReward_2024\nPorsche_911STRewardRecycled_2024\nPorsche_911TurboFlachbauC_1987\n```\n\nTwo eras of 911 clash for one prize — the slant-nose legend, reborn.\n\nHappy Modding!",
-      "image": "images/flachbau.png",
-      "channel": 1580930182544625714
-    },
-    {
-      "key": "hotwheels-core2",
-      "text": "# CURATOR'S COLLECTION — MUSCLE & MYTH\n\nFebruary 10, 2027 – February 20, 2027\n\n70 races — prize car on completion\n\n__Prize Car:__\nHot Wheels Ford Mustang GT\n```\nFord_HotWheelsMustangGT_2005\n```\n\n__Lock-In Cars (Slot 1):__\n```\nAstonMartin_DBSGTZagato_2020\nAstonMartin_DBSSuperleggeraRewardRecycled_2019\nAstonMartin_DBSSuperleggeraReward_2019\nAstonMartin_DBSVolanteReward_2020\nAstonMartin_DBSVolanteRewardRecycled_2020\nPorsche_Manthey911GT3RSReward_2024\nPorsche_Manthey911GT3RSRewardRecycled_2024\nPorsche_911TurboSRewardRecycled_2026\nPorsche_911TurboSReward_2026\nAstonMartin_ValourReward_2024\nAstonMartin_Valour_2024\nAstonMartin_ValourRewardRecycled_2024\nKTM_XBowRReward_2011\nKTM_XBowRRewardRecycled_2011\nPininfarina_BattistaReward_2022\nPininfarina_BattistaNinoFarina_2023\nPininfarina_Battista_2020\nPininfarina_BattistaRewardRecycled_2022\nRAM_1500TRX_2021\nFord_GTReward_2017\nFord_GTHeritageEdition_2017\nFord_GTRewardRecycled66_2017\nFord_GTRewardRecycled_2017\nFord_GTDaytonaHeritageEdition_2021\n```\n\n__Lock-In Cars (Slots 2-5):__\n```\nMercedesBenz_CLKGTR_1999\nAstonMartin_VulcanReward_2016\nAstonMartin_VulcanRewardGold_2016\nAstonMartin_VulcanRewardRecycled_2016\nFSD_ConceptCar_2027\nHotWheels_DeoraII_2003\n```\n\nThe Deora II is the prize in the CATCHING WAVES ShowDown running with this event.\n\nHappy Modding!",
-      "image": "images/hotwheels-core2.png",
-      "channel": 1580930182544625714
-    },
-    {
-      "key": "tournament-286",
-      "text": "# TOURNAMENT 286\n\nFebruary 13, 2027 – February 16, 2027\n\n__Cars:__\nPorsche Cayenne Turbo GT (Gold Star)\n```\nPorsche_CayenneTurboGTRewardRecycled_2022\n```\nJeep Grand Cherokee Trackhawk (Gold Star)\n```\nJeep_GrandCherokeeTrackhawk_2018\n```\nPagani Huayra BC (Gold Star)\n```\nPagani_HuayraBCRewardRecycled_2016\n```\nPagani Huayra Roadster (Gold Star)\n```\nPagani_HuayraRoadsterRewardRecycled_2017\n```\nPorsche Mission R Concept\n```\nPorsche_MissionRConcept_2021\n```\nPorsche 935 'Salzburg'\n```\nPorsche_935Salzburg_2019\n```\n\nHappy Modding!",
-      "image": "images/tournament-286.png",
-      "channel": 1577751274844328048
-    },
-    {
-      "key": "racepass60",
-      "text": "# RACE PASS — SEASON 60\n\nJanuary 14, 2027 – February 11, 2027\n\n__Featured Cars:__\nSS Active's Nissan Skyline FULL DRY CARBON GT-R (BCNR33)\n```\nNissan_ActiveSkylineGTRR33_1995\n```\nDodge Challenger MOPAR Drag Pak\n```\nDodge_ChallengerMoparDragPak_2021\n```\nLamborghini Centenario\n```\nLamborghini_Centenario_2017\n```\n\n__Also in the milestone rewards:__\nLB-Works Chevrolet Camaro IROC Z28 (Gold Star)\n```\nChevrolet_LBCamaroIROCZRewardRecycled_1987\n```\nJaguar C-X75 (Gold Star)\n```\nJaguar_CX75PrototypeRewardRecycled_2013\n```\nPagani Huayra Roadster BC (Gold Star)\n```\nPagani_HuayraBCRoadster_2019\n```\n\nHappy Modding!",
-      "image": "images/racepass60.png",
-      "channel": 1577753626271551659
-    },
-    {
-      "key": "rosso-maranello",
-      "text": "# ROSSO MARANELLO: ELITE PURSUIT\n\nJanuary 1, 2027 - January 8, 2027\n\n30 races, Matera Day half-mile — one car, one slot. This is a Flash event: no prize car at the finish. Lock in the F40 Competizione and race it for parts.\n\n__Flash Car:__\nFerrari F40 Competizione\n```\nFerrari_F40Competizione_1989\n```\n\nRaces 1-3 are showcase drives in a Stage 6 F40 Competizione against Jess in the Honda NSX TNR. Races 4-30 need your own locked in.\n\n__Milestones:__\n$1,000,000 · 675 Gold · Ferrari/F40 fusions 13/8/5 · Stage 6 parts at 15 and 25 wins · 10 Gold Keys at 30 wins\n\nHappy Modding!",
-      "image": "images/rosso-maranello.png",
-      "channel": 1580930182544625714
-    },
-    {
-      "key": "spam-ban-warning-v2",
-      "text": "⚠️ **WARNING - DO NOT MESSAGE IN THIS CHANNEL** ⚠️\nThis channel is a trap for spammers. Anyone who sends a message in this channel will be instantly banned from the server.\nIf you are a real person and were banned by mistake, please contact iamkustomz via DM to have your ban revoked.\nDo not test this. You have been warned.",
-      "channel": 1521019735033122898
-    },
-    {
-      "key": "spam-ban-warning-v3",
-      "text": "⚠️ Warning ⚠️\nAnyone who sends any type of message here will be instantly banned from server and will have to contact @iamkustomz via dm to revoke ban.",
-      "channel": 1521019735033122898
-    },
-    {
-      "key": "spam-ban-warning-v4",
-      "text": "⚠️ Warning ⚠️\nAnyone who sends any type of message here will be instantly banned from server and will have to contact {owner_mention} via dm to revoke ban.",
-      "channel": 1521019735033122898
-    }
-  ]
+ "kind": "csr2-schedule-posts",
+ "posts": [
+  {
+   "key": "season-272-v3",
+   "text": "**Season 272**: November 19, 2026 – December 03, 2026\n\n• PC: Bentley Supersports\n`Bentley_SupersportsReward_2026`\n`Bentley_SupersportsRewardRecycled_2026`\n• MS: Zacoe Lamborghini Temerario\n`Lamborghini_ZacoeTemerarioReward_2024`\n`Lamborghini_ZacoeTemerarioRewardRecycled_2024`",
+   "image": "images/season-272.png"
+  },
+  {
+   "key": "season-273-v3",
+   "text": "**Season 273**: December 03, 2026 – December 17, 2026\n\n• PC: Audi RS 3 Sportback performance edition\n`Audi_RS3SportbackReward_2023`\n`Audi_RS3SportbackRewardRecycled_2023`\n• MS: Ram 1500 SRT® TRX\n`RAM_SRT1500TRXReward_2026`\n`RAM_SRT1500TRXRewardRecycled_2026`",
+   "image": "images/season-273.png"
+  },
+  {
+   "key": "season-274-v3",
+   "text": "**Season 274**: December 17, 2026 – December 31, 2026\n\n• PC: Varis Honda S2000 'Dark Panther'\n`Honda_VarisS2000Reward_2005`\n`Honda_VarisS2000RewardRecycled_2005`\n• MS: Pagani Utopia Roadster\n`Pagani_UtopiaRoadsterReward_2024`\n`Pagani_UtopiaRoadsterRewardRecycled_2024`",
+   "image": "images/season-274.png"
+  },
+  {
+   "key": "tournament-282",
+   "text": "# TOURNAMENT 282\n\nDecember 19, 2026 – December 22, 2026\n\n__Cars:__\nHennessey Camaro Exorcist (Gold Star)\n```\nHennessey_CamaroExorcistRewardRecycled_2017\n```\nHennessey Venom GT Spyder (Gold Star)\n```\nHennessey_VenomGTSpyderRewardRecycled_2016\n```\nMcLaren 720S (Gold Star)\n```\nMcLaren_P14CoupeRewardRecycled_2017\n```\nMcLaren 570S\n```\nMcLaren_570S_2016\n```\nPorsche RWB 993 Rotana\n```\nPorsche_RWB993Rotana_1993\n```\nNissan LB Super Silhouette Silvia S15\n```\nNissan_LBSuperSilhouetteSilviaS15_1999\n```\n\nHappy Modding!",
+   "image": "images/tournament-282.png",
+   "channel": 1577751274844328048
+  },
+  {
+   "key": "tournament-282-final",
+   "text": "# TOURNAMENT 282\n\nDecember 19, 2026 – December 22, 2026\n\n__Cars:__\nHennessey Camaro Exorcist (Gold Star)\n```\nHennessey_CamaroExorcistRewardRecycled_2017\n```\nHennessey Venom GT Spyder (Gold Star)\n```\nHennessey_VenomGTSpyderRewardRecycled_2016\n```\nMcLaren 720S (Gold Star)\n```\nMcLaren_P14CoupeRewardRecycled_2017\n```\nMcLaren 570S\n```\nMcLaren_570S_2016\n```\nPorsche RWB 993 Rotana\n```\nPorsche_RWB993Rotana_1993\n```\nNissan LB Super Silhouette Silvia S15\n```\nNissan_LBSuperSilhouetteSilviaS15_1999\n```\n\nHappy Modding!",
+   "image": "images/tournament-282-final.png",
+   "channel": 1577751274844328048
+  },
+  {
+   "key": "grand-tour-s5",
+   "text": "# GRAND TOUR SEASON 5 — ITALY\n\nDecember 17, 2026 – February 11, 2027\n\n__Main Prize:__\nLamborghini Gallardo LP 570-4 Superleggera\n```\nLamborghini_GallardoSuperleggera_2011\n```\n12 card sets — Milan After Dark to Superleggera Finale\n\nHappy Modding!",
+   "image": "images/grand-tour-s5.png",
+   "channel": 1580906543384232059
+  },
+  {
+   "key": "holiday-pursuit",
+   "text": "# THE HOLIDAY PURSUIT\n\nDecember 22, 2026 – December 31, 2026\n\n100 races — prize car at 70 wins\n\n__Prize Car (70 wins):__\nNilu27 NILU SUMAC RED\n```\nNilu27_NILUSUMAC_2025\n```\n\n__Lock-In Cars (Slots 1-5):__\nLB Lamborghini Aventador Coupé\n```\nLamborghini_LBAventadorLP7004Reward_2011\nLamborghini_LBAventadorLP7004RewardGold_2011\nLamborghini_LBAventadorLP7004RewardRecycled_2011\nLamborghini_LBAventadorLP7004RewardVIP_2011\n```\nLB Silhouette Mazda RX-7\n```\nMazda_LBSuperSilhouetteRX7_1993\nMazda_LBSuperSilhouetteRX7SE_1993\n```\nABT Audi RS7-R\n```\nAudi_ABTRS7RReward_2020\nAudi_ABTRS7RRewardRecycled_2020\n```\nZenvo Aurora Tur\n```\nZenvo_AuroraTur_2024\nZenvo_AuroraTurReward_2024\nZenvo_AuroraTurRewardRecycled_2024\n```\nAston Martin DBR22\n```\nAstonMartin_DBR22_2023\n```\n\nHappy Modding!",
+   "image": "images/holiday-pursuit.png",
+   "channel": 1580930182544625714
+  },
+  {
+   "key": "skyborne-sprint",
+   "text": "# SKYBORNE SPRINT\n\nDecember 24, 2026 – December 31, 2026\n\n60 races — prize car at 60 wins\n\n__Prize Car (60 wins):__\nCzinger 21C HDF\n```\nCzinger_21C_2021\n```\n\n__Lock-In Cars — Slot 1:__\nPorsche 718 Boxster S\n```\nPorsche_718BoxsterS_2017\n```\n2017 Honda Civic Type R\n```\nHonda_CivicTypeR_2017\n```\nVolkswagen Golf GTI Rocket Bunny\n```\nVolkswagen_RocketBunnyGolfGTI_2014\n```\nLotus Exige LF1\n```\nLotus_ExigeLF1_2014\n```\nArk Performance Hyundai Veloster\n```\nHyundai_VelosterTurboRSpecARK_2014\n```\nAlpine A110\n```\nAlpine_A110_2018\n```\nMINI John Cooper Works GP\n```\nMini_CooperJCWGP_2020\n```\nRocket Bunny Mazda MX-5 Miata\n```\nMazda_PandeMMX5_2016\n```\n2014 BMW M235i Coupé\n```\nBMW_M235iCoupe_2014\n```\nFord F-150 SVT Raptor\n```\nFord_F150SVTRaptor_2014\n```\nAudi RS 5 Coupé\n```\nAudi_RS5Coupe_2014\n```\nDodge Challenger SRT Hellcat\n```\nDodge_ChallengerSRTHellcat_2015\nDodge_ChallengerSRTHellcatReward_2015\nDodge_ChallengerSRTHellcatRewardRecycled_2015\n```\nHyundai Elantra N\n```\nHyundai_ElantraNReward_2022\nHyundai_ElantraNRewardRecycled_2022\n```\n\n__Lock-In Cars — Slots 2 & 3:__\nChevrolet Corvette C7.R\n```\nChevrolet_CorvetteC7REditionReward_2015\nChevrolet_CorvetteC7REditionRewardRecycled_2015\n```\nDodge Viper ACR\n```\nDodge_ViperACRReward_2016\nDodge_ViperACRRewardRecycled_2016\n```\n\nHappy Modding!",
+   "image": "images/skyborne-sprint.png",
+   "channel": 1577755977942441994
+  },
+  {
+   "key": "showdown275-elite",
+   "text": "# Elite Showdown - Season 275\n\n__Shift patterns:__\nToyota GR Yaris TNR - <n.A.>\nLamborghini Huracan Coupe (Gold Star) - <https://www.youtube.com/watch?v=B7Sy0j3UagY>\nShelby Cobra Daytona Coupe (Purple Star) - <n.A.>\nPlymouth Superbird - <https://www.youtube.com/watch?v=j-iLkecMpe8>\nFerrari Amalfi (Gold Star) (Prize car) - <n.A.>\n\nHappy Racing!",
+   "image": "images/showdown275-elite.png",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "showdown275-championship",
+   "text": "# Championship Showdown - Season 275\n\n__Shift patterns:__\nPagani Utopia Roadster (Purple Star) - <n.A.>\nPagani Utopia Roadster (Gold Star) - <n.A.>\nFerrari Amalfi (Gold Star) - <n.A.>\nLamborghini LB Silhouette Works Murcielago (Purple Star) - <https://www.youtube.com/watch?v=A1GePxYbkAI>\nMcLaren Artura (Gold Star) - <https://www.youtube.com/watch?v=3vkA70YeAuY>\nFerrari Amalfi (Purple Star) - <n.A.>\nLamborghini LB Silhouette Works Murcielago (Gold Star) - <https://www.youtube.com/watch?v=A1GePxYbkAI&t=72s>\nMcLaren Artura (Purple Star) - <https://www.youtube.com/watch?v=z98uLZKDbw4>\n\nHappy Racing!",
+   "image": "images/showdown275-championship.png",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "tournament-283",
+   "text": "# TOURNAMENT 283\n\nJanuary 2, 2027 – January 5, 2027\n\n__Cars:__\nNissan Z NISMO (RZ34) (Gold Star)\n```\nNissan_ZNISMORewardRecycled_2024\n```\nNissan GT-R NISMO GT3\n```\nNissan_GTRNISMOGT3_2015\n```\nChevrolet COPO Camaro (Gold Star)\n```\nChevrolet_COPOCamaroRewardRecycled_2019\n```\nDodge Challenger SRT Demon HPE1200 (Gold Star)\n```\nDodge_HPE1200DemonGold_2018\n```\nFord Mustang \"10th Anniversary Edition RTR\" Spec 5\n```\nFord_MustangRTRSPEC5_2019\n```\n2018 Ford Mustang GT\n```\nFord_MustangGTFastbackTNR_2018\n```\n\nHappy Modding!",
+   "image": "images/tournament-283.png",
+   "channel": 1577751274844328048
+  },
+  {
+   "key": "showdown275-elite-v2",
+   "text": "# Elite Showdown - Season 275\n\n__Shift patterns:__\nToyota GR Yaris TNR - <n.A.>\nLamborghini Huracan Coupe (Gold Star) - <https://www.youtube.com/watch?v=B7Sy0j3UagY>\nShelby Cobra Daytona Coupe (Purple Star) - <n.A.>\nPlymouth Superbird - <https://www.youtube.com/watch?v=j-iLkecMpe8>\nFerrari Amalfi (Gold Star) (Prize car) - <n.A.>\n\nHappy Modding!",
+   "image": "images/showdown275-elite.png",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "showdown275-championship-v2",
+   "text": "# Championship Showdown - Season 275\n\n__Shift patterns:__\nPagani Utopia Roadster (Purple Star) - <n.A.>\nPagani Utopia Roadster (Gold Star) - <n.A.>\nFerrari Amalfi (Gold Star) - <n.A.>\nLamborghini LB Silhouette Works Murcielago (Purple Star) - <https://www.youtube.com/watch?v=A1GePxYbkAI>\nMcLaren Artura (Gold Star) - <https://www.youtube.com/watch?v=3vkA70YeAuY>\nFerrari Amalfi (Purple Star) - <n.A.>\nLamborghini LB Silhouette Works Murcielago (Gold Star) - <https://www.youtube.com/watch?v=A1GePxYbkAI&t=72s>\nMcLaren Artura (Purple Star) - <https://www.youtube.com/watch?v=z98uLZKDbw4>\n\nHappy Modding!",
+   "image": "images/showdown275-championship.png",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "hotwheels-core1",
+   "text": "# CURATOR'S COLLECTION — SKULL & CHROME\n\nJanuary 6, 2027 – January 16, 2027\n\n70 races — prize car on completion\n\n__Prize Car:__\nHot Wheels Bone Shaker\n```\nHotWheels_BoneShaker_2011\n```\n\n__Lock-In Cars (Slot 1):__\n```\nAstonMartin_DBSGTZagato_2020\nAstonMartin_DBSSuperleggeraRewardRecycled_2019\nAstonMartin_DBSSuperleggeraReward_2019\nAstonMartin_DBSVolanteReward_2020\nAstonMartin_DBSVolanteRewardRecycled_2020\nPorsche_Manthey911GT3RSReward_2024\nPorsche_Manthey911GT3RSRewardRecycled_2024\nPorsche_911TurboSRewardRecycled_2026\nPorsche_911TurboSReward_2026\nAstonMartin_ValourReward_2024\nAstonMartin_Valour_2024\nAstonMartin_ValourRewardRecycled_2024\nKTM_XBowRReward_2011\nKTM_XBowRRewardRecycled_2011\nPininfarina_BattistaReward_2022\nPininfarina_BattistaNinoFarina_2023\nPininfarina_Battista_2020\nPininfarina_BattistaRewardRecycled_2022\nRAM_1500TRX_2021\nFord_GTReward_2017\nFord_GTHeritageEdition_2017\nFord_GTRewardRecycled66_2017\nFord_GTRewardRecycled_2017\nFord_GTDaytonaHeritageEdition_2021\n```\n\n__Lock-In Cars (Slots 2-5):__\n```\nFord_MustangMachE1400_2021\nLamborghini_Veneno_2013\nLamborghini_VenenoGold_2013\nPagani_HuayraR_2021\nHotWheels_TwinMill_2001\n```\n\nThe Twin Mill is the prize in the THE TWIN THREAT ShowDown running with this event.\n\nHappy Modding!",
+   "image": "images/hotwheels-core1.png",
+   "channel": 1580930182544625714
+  },
+  {
+   "key": "forged-fury",
+   "text": "# FORGED FURY\n\nDecember 30, 2026 – January 6, 2027\n\n60 races — prize car on completion\n\n__Prize Car:__\nWeaver Customs Chevrolet Pick-Up 3100 'The One'\n```\nChevrolet_WeaverCustoms3100_1956\n```\n\n__Lock-In Cars (Slots 1-2):__\n```\nPlymouth_WeaverCustomsCudaTorcReward_2016\nPlymouth_WeaverCustomsCudaTorcRewardRecycled_2016\nPlymouth_WeaverCustomsCudaTorcReward4thJuly_2016\nChevrolet_WeaverCamaro_1969\n```\n\nRex runs a Rimac Nevera R in the showcase races — opponent only, not a lock-in.\n\nHappy Modding!",
+   "image": "images/forged-fury.png",
+   "channel": 1580930182544625714
+  },
+  {
+   "key": "twin-threat",
+   "text": "# Showdown - Hot Wheels · THE TWIN THREAT\n\n__Shift patterns:__\nFord Mustang Mach-E 1400 - <https://www.youtube.com/watch?v=8O-Zk9zku9I>\nLamborghini Veneno (Gold Star) - <https://www.youtube.com/watch?v=xQYk0R_t40M>\nLamborghini Veneno (Purple Star) - <https://www.youtube.com/watch?v=w5sOV6i01a0>\nPagani Huayra R - <https://www.youtube.com/watch?v=H0NAJoZ-B8g>\n2017 Ford GT (Purple Star) - <https://www.youtube.com/watch?v=heDYYchE0Bc>\n2019 Ford GT \"Heritage Edition\" - <https://www.youtube.com/watch?v=FzdiMln8g-g>\n2017 Ford GT '66 Heritage Edition (Gold Star) - <https://www.youtube.com/watch?v=uWc19ZV1RF8>\n2017 Ford GT (Gold Star) - <https://www.youtube.com/watch?v=sC4hYtbhNrY>\nKTM X-BOW R (Purple Star) - <https://www.youtube.com/watch?v=vEL6soFNGio>\nKTM X-BOW R (Gold Star) - <https://www.youtube.com/watch?v=qfbtRT2G25c>\nPorsche Manthey 911 GT3 RS (992.1) (Purple Star) - <https://www.youtube.com/watch?v=wFopl06gzQc>\nPorsche Manthey 911 GT3 RS (992.1) (Gold Star) - <https://www.youtube.com/watch?v=j2kClM-h2WI>\nHot Wheels Twin Mill (Prize car) - <n.A.>\n\nHappy Modding!",
+   "image": "images/twin-threat.png",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "showdown276-elite",
+   "text": "# Elite Showdown - Season 276\n\n__Shift patterns:__\nToyota GR Yaris TNR - <n.A.>\nChevrolet Corvette Stingray (Gold Star) - <https://www.youtube.com/watch?v=iewUCy7AcAI>\nPorsche 911 R (Gold Star) - <https://www.youtube.com/watch?v=PslUus9v1ZQ>\nPorsche Carrera GT - <https://www.youtube.com/watch?v=EIXscgzmB2I>\nFord Mustang Dark Horse SC (Gold Star) (Prize car) - <https://www.youtube.com/watch?v=sKYEclShjvQ>\n\nHappy Modding!",
+   "image": "images/showdown276-elite.png",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "showdown276-championship",
+   "text": "# Championship Showdown - Season 276\n\n__Shift patterns:__\nMaserati GranTurismo Trofeo (Purple Star) - <n.A.>\nMaserati GranTurismo Trofeo (Gold Star) - <n.A.>\nFord Mustang Dark Horse SC (Gold Star) - <https://www.youtube.com/watch?v=sKYEclShjvQ>\nHonda Varis S2000 'Dark Pather' (Purple Star) - <https://www.youtube.com/watch?v=CYuVTn-WiFA>\nMcLaren Vorsteiner 570-VX (Gold Star) - <https://www.youtube.com/watch?v=NqrxpqhRnJc>\nFord Mustang Dark Horse SC (Purple Star) - <https://www.youtube.com/watch?v=aXTK5d5QGho>\nHonda Varis S2000 'Dark Pather' (Gold Star) - <https://www.youtube.com/watch?v=-aNsZ1VnEPM>\nMcLaren Vorsteiner 570-VX (Purple Star) - <https://www.youtube.com/watch?v=AvTEGqY0tRw>\n\nHappy Modding!",
+   "image": "images/showdown276-championship.png",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "tournament-284",
+   "text": "# TOURNAMENT 284\n\nJanuary 16, 2027 – January 19, 2027\n\n__Cars:__\nNoble M500\n```\nNoble_M500_2022\n```\nUltima RS Gold (Gold Star)\n```\nUltima_RSGold_2020\n```\nPorsche 911 GT2 RS Clubsport (991)\n```\nPorsche_911GT2RSClubSportSalzburg_2019\n```\nPorsche 918 Spyder Weissach Package (Gold Star)\n```\nPorsche_918SpyderGold_2015\n```\nMercedes-Benz CLK-GTR\n```\nMercedesBenz_CLKGTR_1999\n```\nPorsche 911 GT1 Straßenversion\n```\nPorsche_911GT1StraBenversion_1996\n```\n\nHappy Modding!",
+   "image": "images/tournament-284.png",
+   "channel": 1577751274844328048
+  },
+  {
+   "key": "six-brawn",
+   "text": "# SIX: BRAWN\n\nJanuary 16, 2027 – January 24, 2027\n\n60 races — prize car on completion\n\n__Prize Car:__\nDodge Charger Super Bee\n```\nDodge_ChargerSuperBee_2027\n```\n\n__Lock-In Cars (Slots 1-2):__\n```\nDodge_ChargerSixpackReward_2025\nDodge_ChargerSixpackRewardRecycled_2025\nBuick_GNX_1987\n```\n\nSix cylinders per beast. Zero mercy. GNX brings the legend; Charger Scat Pack brings the modern muscle.\n\nHappy Modding!",
+   "image": "images/six-brawn.png",
+   "channel": 1580930182544625714
+  },
+  {
+   "key": "fnf-challengers-run-v",
+   "text": "# CREW'S CODE: CHALLENGER'S RUN V\n\nJanuary 23, 2027 – February 5, 2027\n\n60 races — prize car on completion\n\n__Prize Car:__\nDom Toretto's Dodge Charger R/T 'Tantrum'\n```\nDodge_ChargerTantrumF9_1970\n```\n\n__Lock-In Cars (Slots 1-3):__\n```\nToyota_GRSupraF9_2020\nMercedesAMG_GTSF8_2015\nHonda_S2000F1_2001\nHonda_S2000F2_2001\n```\n\nNeed a wildly fast ride for Chapter V? Defeat Dana and claim the Tantrum.\n\nHappy Modding!",
+   "image": "images/fnf-challengers-run-v.png",
+   "channel": 1580930182544625714
+  },
+  {
+   "key": "hypercar-sanctum-flash",
+   "text": "# HYPERCAR SANCTUM: FLASH\n\nJanuary 23, 2027 – January 31, 2027\n\n30 races, Route 66 Night — one car, one slot. This is a Flash event: no prize car at the finish. Acquire the Fenomeno, lock it in, and race it for parts.\n\n__Flash Car:__\nLamborghini Fenomeno\n```\nLamborghini_Fenomeno_2026\n```\n\nRaces 1-3 are showcase drives in the Fenomeno. Races 4-30 need your own locked in.\n\n__Milestones:__\n$1,250,000 · 675 Gold · Fenomeno fusions · Stage 6 parts at 15 and 25 wins · 10 Gold Keys at 30 wins\n\nBase Fenomeno only — the Fenomeno R and Roadster are not in this one.\n\nHappy Modding!",
+   "image": "images/hypercar-sanctum.png",
+   "channel": 1580930182544625714
+  },
+  {
+   "key": "fnf-chapter-v",
+   "text": "# CREW'S CODE: CHAPTER V: UNSTOPPABLE\n\nJanuary 25, 2027 – February 4, 2027\n\n70 races — prize car on completion\n\n__Prize Car:__\nRoman's Pontiac Fiero\n```\nPontiac_FieroF9_1986\n```\n\n__Lock-In Cars:__\nSlot 1:\n```\nJaguar_FTypeRCoupeF8_2016\nDodge_ChargerTantrumF9_1970\n```\nSlot 2:\n```\nNissan_SkylineGTRR34F2_1999\nFnF_FlipCar_2013\n```\nSlots 3-5 (unique cars, one each):\n```\nNoble_M600F9_2017\nDodge_ChargerRTF4_1970\nChevrolet_CorvetteGrandSportF5_1966\n```\n\nPush your engineering to the extreme, outrun the best, and park Roman's Pontiac Fiero in your garage. Yes, the rocket comes with it. Victory Lap V unlocks when you finish.\n\nHappy Modding!",
+   "image": "images/fnf-chapter-v.png",
+   "channel": 1580930182544625714
+  },
+  {
+   "key": "fnf-sd5-unstoppable",
+   "text": "# Showdown - FNF 2026 · CHAPTER V: UNSTOPPABLE (SD 5)\n\n__Shift patterns:__\nTej's Mercedes-AMG GT S - <https://www.youtube.com/watch?v=ebTkdOA6upI>\nJohnny Tran's Veilside Honda S2000 - <https://www.youtube.com/watch?v=D2HBcQC7nBo>\nHan's Toyota GR Supra - <https://www.youtube.com/watch?v=x5ok1jFDIUU>\nDeckard Shaw's Jaguar F-TYPE - <https://www.youtube.com/watch?v=bQIIGR57Zqo>\nBrian's C-WEST Nissan Skyline GT-R (BNR34) - <n.A.>\nDom Toretto's Dodge Charger R/T 'Tantrum' - <https://www.youtube.com/watch?v=LZb8x-sXl7w>\nSuki's Veilside Honda S2000 - <https://www.youtube.com/watch?v=R73JIgmHa20>\nMagdalene Shaw's Noble M600 (Prize car) - <https://www.youtube.com/watch?v=wWJyttoC89g>\n\nHappy Modding!",
+   "image": "images/fnf-sd5-unstoppable.png",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "showdown277-elite",
+   "text": "# Elite Showdown - Season 277\n\n__Shift patterns:__\nToyota GR Yaris TNR - <n.A.>\nJeep Grand Cherokee Trackhawk (BilletSilver) - <https://www.youtube.com/watch?v=Tm4TdqFiEqE>\nNissan Rocket Bunny Silvia S15 (Astral) - <https://www.youtube.com/watch?v=ng6om2Ef3AI>\nBugatti EB110 Super Sport - <https://www.youtube.com/watch?v=FvLfoCR_rCg>\nMercedes AMG CLE 53 Coupe (Gold Star) (Prize car) - <n.A.>\n\nHappy Modding!",
+   "image": "images/showdown277-elite.png",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "showdown277-championship",
+   "text": "# Championship Showdown - Season 277\n\n__Shift patterns:__\nLamborghini Fenomeno Roadster (Gold Star) - <n.A.>\nLamborghini Fenomeno Roadster (Purple Star) - <n.A.>\nMercedes AMG CLE 53 Coupe (Gold Star) - <n.A.>\nLotus Evija (Purple Star) - <https://www.youtube.com/watch?v=qaSpWS1Xd1E>\nNissan 2024 GT-R NISMO (R35) Japan Spec (Gold Star) - <https://www.youtube.com/watch?v=AlzTddyMZS8>\nMercedes AMG CLE 53 Coupe (Purple Star) - <n.A.>\nLotus Evija (Gold Star) - <https://www.youtube.com/watch?v=qaSpWS1Xd1E&t=73s>\nNissan 2024 GT-R NISMO (R35) Japan Spec (Purple Star) - <https://www.youtube.com/watch?v=yyQvRpGVmrw>\n\nHappy Modding!",
+   "image": "images/showdown277-championship.png",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "catching-waves",
+   "text": "# Showdown - Hot Wheels · CATCHING WAVES\n\n__Shift patterns:__\nMercedes-Benz CLK-GTR - <https://www.youtube.com/watch?v=l9OmrWbWatg>\nAston Martin Vulcan (Gold Star) - <https://www.youtube.com/watch?v=JiBAFDg0Y_M>\nAston Martin Vulcan AMR Pro (AstonMartin_VulcanRewardGold_2016) - <https://www.youtube.com/watch?v=PBlusJ5n0-Y>\nAston Martin Vulcan AMR Pro (AstonMartin_VulcanReward_2016) - <https://www.youtube.com/watch?v=7fEvM_A5b58>\nFSD FrankNStein - <https://www.youtube.com/watch?v=7GLXSsfp_aA>\n2017 Ford GT (Purple Star) - <https://www.youtube.com/watch?v=heDYYchE0Bc>\n2019 Ford GT \"Heritage Edition\" - <https://www.youtube.com/watch?v=FzdiMln8g-g>\n2017 Ford GT '66 Heritage Edition (Gold Star) - <https://www.youtube.com/watch?v=uWc19ZV1RF8>\n2017 Ford GT (Gold Star) - <https://www.youtube.com/watch?v=sC4hYtbhNrY>\nKTM X-BOW R (Purple Star) - <https://www.youtube.com/watch?v=vEL6soFNGio>\nKTM X-BOW R (Gold Star) - <https://www.youtube.com/watch?v=qfbtRT2G25c>\nPorsche Manthey 911 GT3 RS (992.1) (Purple Star) - <https://www.youtube.com/watch?v=wFopl06gzQc>\nPorsche Manthey 911 GT3 RS (992.1) (Gold Star) - <https://www.youtube.com/watch?v=j2kClM-h2WI>\nHot Wheels Deora II (Prize car) - <n.A.>\n\nHappy Modding!",
+   "image": "images/catching-waves.png",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "showdown278-elite",
+   "text": "# Elite Showdown - Season 278\n\n__Shift patterns:__\nAston Martin Vantage (Gold Star) - <https://www.youtube.com/watch?v=L2XrNR2Unyg>\nChevrolet Corvette Stingray (Gold Star) - <https://www.youtube.com/watch?v=iewUCy7AcAI>\nBMW VARIS M4 GTS (Gold Star) - <https://www.youtube.com/watch?v=rLrcn2gbT9A>\nPlymouth HEMI Cuda - <https://www.youtube.com/watch?v=jFaXUSSz3Nk>\nBentley Supersports (Gold Star) (Prize car) - <https://www.youtube.com/watch?v=2x0JpWYwGcE>\n\nHappy Modding!",
+   "image": "images/showdown278-elite.png",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "showdown278-championship",
+   "text": "# Championship Showdown - Season 278\n\n__Shift patterns:__\nAudi RS 5 Avant (Purple Star) - <n.A.>\nAudi RS 5 Avant (Gold Star) - <n.A.>\nBentley Supersports (Gold Star) - <https://www.youtube.com/watch?v=2x0JpWYwGcE>\nPorsche 911 Targa 4S Heritage (992) (Purple Star) - <https://www.youtube.com/watch?v=OGlaRDpwULM>\nHonda AIMGAIN GT NSX (BerlinaBlack) (Gold Star) - <https://www.youtube.com/watch?v=wUpcItuYPtw>\nBentley Supersports (Purple Star) - <https://www.youtube.com/watch?v=em6s_JNb-g8>\nPorsche 911 Targa 4S Heritage (992) (Black) (Gold Star) - <https://www.youtube.com/watch?v=CPaUNkKW1UU>\nHonda AIMGAIN GT NSX (Purple Star) - <https://www.youtube.com/watch?v=odUcL3pa7-Q>\n\nHappy Modding!",
+   "image": "images/showdown278-championship.png",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "vault-finale-echoes-1",
+   "text": "# Showdown - Jerry's Vault · #141 ECHOES OF FREEDOM (1/2)\n\n__Shift patterns:__\nMazda RX-7 Rocket Bunny (Purple Star) `Mazda_RX7Reward_1993` - <https://www.youtube.com/watch?v=UeexWwIsKO0>\nMazda RX-7 Rocket Bunny (Gold Star) `Mazda_RX7RewardRecycled_1993` - <https://www.youtube.com/watch?v=HbF_UHq5Euc>\nNissan Silvia (S15) Rocket Bunny `Nissan_SilviaS15RocketBunny_1999` - <https://www.youtube.com/watch?v=ng6om2Ef3AI>\nPorsche 911 RWB (993) (Purple Star) `Porsche_RWB993Reward_1993` - <https://www.youtube.com/watch?v=djCDUJjNQ4w>\nPorsche 911 RWB (993) (Gold Star) `Porsche_RWB993RewardRecycled_1993` - <https://www.youtube.com/watch?v=FnDWSI4gfR8>\nMazda RX-7 (Tuner Stars) `Mazda_RX7TNR_1993` - <https://www.youtube.com/watch?v=cUJTOY3l51o>\nLB Works Honda NSX-R (Purple Star) `Honda_NSXLBWorksReward_1992` - <https://www.youtube.com/watch?v=MQ9x3yi60TY>\nLB Works Honda NSX-R (Gold Star) `Honda_NSXLBWorksRewardRecycled_1992` - <https://www.youtube.com/watch?v=MQ9x3yi60TY&t=72s>\nPandem Nissan Skyline GT-R (BCNR33) (Purple Star) `Nissan_PandeMGTRR33Reward_1995` - <https://www.youtube.com/watch?v=wBqdJoqnR90>\nPandem Nissan Skyline GT-R (BCNR33) (Gold Star) `Nissan_PandeMGTRR33RewardRecycled_1995` - <https://www.youtube.com/watch?v=TGkqaeJgqL4>\nLB Silhouette Mazda RX-7 `Mazda_LBSuperSilhouetteRX7_1993` - <https://www.youtube.com/watch?v=mN-s8aEoPM0>\nHoonigan RWB Porsche 911 Turbo `Porsche_RWB911Turbo_1991` - <https://www.youtube.com/watch?v=gxZNcvqMlZk>\n1992 Honda NSX Type R (Tuner Stars) `Honda_NSXTNR_1992` - <https://www.youtube.com/watch?v=2_zws4UmSIY>\nPorsche 911 GT2 (993) `Porsche_911GT2_1993` - <https://www.youtube.com/watch?v=0-0FhEQfHFU>\nLamborghini Diablo SV `Lamborghini_DiabloSV_1997` - <https://www.youtube.com/watch?v=0hvHlLT8jpc>\nFerrari 512 TR `Ferrari_512TR_1991` - <https://www.youtube.com/watch?v=w2NNRMc7EA4>",
+   "image": "",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "vault-finale-echoes-2",
+   "text": "# Showdown - Jerry's Vault · #141 ECHOES OF FREEDOM (2/2 — continued)\n\n__Shift patterns (continued):__\nChevrolet Corvette (C4) ZR-1 `Chevrolet_CorvetteC4ZR1_1994` - <https://www.youtube.com/watch?v=yIOQxEUZAO8>\nDodge Viper GTS (SRII) `Dodge_ViperGTS_1996` - <https://www.youtube.com/watch?v=VJP819WvhLk>\nRWB Porsche 911 (F-Series) NARRO STYLE (Purple Star) `Porsche_911RWBReward_1972` - <https://www.youtube.com/watch?v=6-lVJgDzfgM>\nRWB Porsche 911 (F-Series) NARRO STYLE (Gold Star) `Porsche_911RWBRewardRecycled_1972` - <https://www.youtube.com/watch?v=ZwhkHH9G3vA>\nRocket Bunny Boss Aero Nissan 240SX (S14) (Purple Star) `Nissan_240SXRocketBunnyBossReward_1995` - <https://www.youtube.com/watch?v=d3C2aj9uSNY>\nRocket Bunny Boss Aero Nissan 240SX (S14) (Gold Star) `Nissan_240SXRocketBunnyBossRewardRecycled_1995` - <https://www.youtube.com/watch?v=tnVEr10pUyI>\nRWB Porsche 911 (964) (Purple Star) `Porsche_RWB964Reward_1991` - <https://www.youtube.com/watch?v=NfveHpgby4c>\nRWB Porsche 911 (964) (Gold Star) `Porsche_RWB964RewardRecycled_1991` - <https://www.youtube.com/watch?v=6dh4Kh8qLhU>\nMercedes-Benz CLK-GTR `MercedesBenz_CLKGTR_1999` - <https://www.youtube.com/watch?v=l9OmrWbWatg>\nAlfa Romeo 8C Spider (Purple Star) `AlfaRomeo_8CSpiderReward_2009` - <https://www.youtube.com/watch?v=BXhyk3QyX3Q>\nAlfa Romeo 8C Spider (Gold Star) `AlfaRomeo_8CSpiderRewardRecycled_2009` - <https://www.youtube.com/watch?v=Lb6aCeZ29Bs>\nPontiac Firebird Trans-Am WS6 (Prize car) `Pontiac_FirebirdTransAm_2002` - <n.A.>\n\nHappy Modding!",
+   "image": "images/vault-finale-echoes-of-freedom.png",
+   "channel": 1569733537295368343
+  },
+  {
+   "key": "tournament-285",
+   "text": "# TOURNAMENT 285\n\nJanuary 30, 2027 – February 2, 2027\n\n__Cars:__\nAudi RS 7 Sportback (Gold Star)\n```\nAudi_RS7SportbackRewardRecycled_2020\n```\nAudi RS e-tron GT (Gold Star)\n```\nAudi_RSetronGTRewardRecycled_2022\n```\nKTM X-BOW R (Gold Star)\n```\nKTM_XBowRRewardRecycled_2011\n```\nVUHL 05RR (Gold Star)\n```\nVUHL_05RRRewardRecycled_2019\n```\nFerrari FXX K\n```\nFerrari_FXXKReward_2014\n```\nFerrari FXX K Evo (Gold Star)\n```\nFerrari_FXXKEvo_2018\n```\n\nHappy Modding!",
+   "image": "images/tournament-285.png",
+   "channel": 1577751274844328048
+  },
+  {
+   "key": "flachbau-legacy",
+   "text": "# FLACHBAU LEGACY\n\nFebruary 3, 2027 – February 10, 2027\n\n60 races — prize car on completion\n\n__Prize Car:__\nPorsche 911 Flachbau RS (991.2)\n```\nPorsche_911FlachbauRS_2026\n```\n\n__Lock-In Cars (Slots 1-2):__\n```\nPorsche_911STReward_2024\nPorsche_911STRewardRecycled_2024\nPorsche_911TurboFlachbauC_1987\n```\n\nTwo eras of 911 clash for one prize — the slant-nose legend, reborn.\n\nHappy Modding!",
+   "image": "images/flachbau.png",
+   "channel": 1580930182544625714
+  },
+  {
+   "key": "hotwheels-core2",
+   "text": "# CURATOR'S COLLECTION — MUSCLE & MYTH\n\nFebruary 10, 2027 – February 20, 2027\n\n70 races — prize car on completion\n\n__Prize Car:__\nHot Wheels Ford Mustang GT\n```\nFord_HotWheelsMustangGT_2005\n```\n\n__Lock-In Cars (Slot 1):__\n```\nAstonMartin_DBSGTZagato_2020\nAstonMartin_DBSSuperleggeraRewardRecycled_2019\nAstonMartin_DBSSuperleggeraReward_2019\nAstonMartin_DBSVolanteReward_2020\nAstonMartin_DBSVolanteRewardRecycled_2020\nPorsche_Manthey911GT3RSReward_2024\nPorsche_Manthey911GT3RSRewardRecycled_2024\nPorsche_911TurboSRewardRecycled_2026\nPorsche_911TurboSReward_2026\nAstonMartin_ValourReward_2024\nAstonMartin_Valour_2024\nAstonMartin_ValourRewardRecycled_2024\nKTM_XBowRReward_2011\nKTM_XBowRRewardRecycled_2011\nPininfarina_BattistaReward_2022\nPininfarina_BattistaNinoFarina_2023\nPininfarina_Battista_2020\nPininfarina_BattistaRewardRecycled_2022\nRAM_1500TRX_2021\nFord_GTReward_2017\nFord_GTHeritageEdition_2017\nFord_GTRewardRecycled66_2017\nFord_GTRewardRecycled_2017\nFord_GTDaytonaHeritageEdition_2021\n```\n\n__Lock-In Cars (Slots 2-5):__\n```\nMercedesBenz_CLKGTR_1999\nAstonMartin_VulcanReward_2016\nAstonMartin_VulcanRewardGold_2016\nAstonMartin_VulcanRewardRecycled_2016\nFSD_ConceptCar_2027\nHotWheels_DeoraII_2003\n```\n\nThe Deora II is the prize in the CATCHING WAVES ShowDown running with this event.\n\nHappy Modding!",
+   "image": "images/hotwheels-core2.png",
+   "channel": 1580930182544625714
+  },
+  {
+   "key": "tournament-286",
+   "text": "# TOURNAMENT 286\n\nFebruary 13, 2027 – February 16, 2027\n\n__Cars:__\nPorsche Cayenne Turbo GT (Gold Star)\n```\nPorsche_CayenneTurboGTRewardRecycled_2022\n```\nJeep Grand Cherokee Trackhawk (Gold Star)\n```\nJeep_GrandCherokeeTrackhawk_2018\n```\nPagani Huayra BC (Gold Star)\n```\nPagani_HuayraBCRewardRecycled_2016\n```\nPagani Huayra Roadster (Gold Star)\n```\nPagani_HuayraRoadsterRewardRecycled_2017\n```\nPorsche Mission R Concept\n```\nPorsche_MissionRConcept_2021\n```\nPorsche 935 'Salzburg'\n```\nPorsche_935Salzburg_2019\n```\n\nHappy Modding!",
+   "image": "images/tournament-286.png",
+   "channel": 1577751274844328048
+  },
+  {
+   "key": "racepass60",
+   "text": "# RACE PASS — SEASON 60\n\nJanuary 14, 2027 – February 11, 2027\n\n__Featured Cars:__\nSS Active's Nissan Skyline FULL DRY CARBON GT-R (BCNR33)\n```\nNissan_ActiveSkylineGTRR33_1995\n```\nDodge Challenger MOPAR Drag Pak\n```\nDodge_ChallengerMoparDragPak_2021\n```\nLamborghini Centenario\n```\nLamborghini_Centenario_2017\n```\n\n__Also in the milestone rewards:__\nLB-Works Chevrolet Camaro IROC Z28 (Gold Star)\n```\nChevrolet_LBCamaroIROCZRewardRecycled_1987\n```\nJaguar C-X75 (Gold Star)\n```\nJaguar_CX75PrototypeRewardRecycled_2013\n```\nPagani Huayra Roadster BC (Gold Star)\n```\nPagani_HuayraBCRoadster_2019\n```\n\nHappy Modding!",
+   "image": "images/racepass60.png",
+   "channel": 1577753626271551659
+  },
+  {
+   "key": "rosso-maranello",
+   "text": "# ROSSO MARANELLO: ELITE PURSUIT\n\nJanuary 1, 2027 - January 8, 2027\n\n30 races, Matera Day half-mile — one car, one slot. This is a Flash event: no prize car at the finish. Lock in the F40 Competizione and race it for parts.\n\n__Flash Car:__\nFerrari F40 Competizione\n```\nFerrari_F40Competizione_1989\n```\n\nRaces 1-3 are showcase drives in a Stage 6 F40 Competizione against Jess in the Honda NSX TNR. Races 4-30 need your own locked in.\n\n__Milestones:__\n$1,000,000 · 675 Gold · Ferrari/F40 fusions 13/8/5 · Stage 6 parts at 15 and 25 wins · 10 Gold Keys at 30 wins\n\nHappy Modding!",
+   "image": "images/rosso-maranello.png",
+   "channel": 1580930182544625714
+  },
+  {
+   "key": "spam-ban-warning-v2",
+   "text": "⚠️ **WARNING - DO NOT MESSAGE IN THIS CHANNEL** ⚠️\nThis channel is a trap for spammers. Anyone who sends a message in this channel will be instantly banned from the server.\nIf you are a real person and were banned by mistake, please contact iamkustomz via DM to have your ban revoked.\nDo not test this. You have been warned.",
+   "channel": 1521019735033122898
+  },
+  {
+   "key": "spam-ban-warning-v3",
+   "text": "⚠️ Warning ⚠️\nAnyone who sends any type of message here will be instantly banned from server and will have to contact @iamkustomz via dm to revoke ban.",
+   "channel": 1521019735033122898
+  },
+  {
+   "key": "spam-ban-warning-v4",
+   "text": "⚠️ Warning ⚠️\nAnyone who sends any type of message here will be instantly banned from server and will have to contact {owner_mention} via dm to revoke ban.",
+   "channel": 1521019735033122898
+  },
+  {
+   "key": "molsheim-masterpiece",
+   "text": "# MOLSHEIM MASTERPIECE\n\nDecember 15, 2026 – December 22, 2026\n60 races · 3 lock-ins\n\n__Prize Car (win 60):__\nBugatti Divo\n```\nBugatti_Divo_2019\n```\n\n__Lock-ins (slots 2–3):__\nMercedes-AMG CLA EV (Purple Star)\n```\nMercedesAMG_CLAEVReward_2025\n```\nMercedes-AMG CLA EV (Gold Star)\n```\nMercedesAMG_CLAEVRewardRecycled_2025\n```\nLamborghini Urus Performante (Purple Star)\n```\nLamborghini_UrusPerformanteReward_2023\n```\nLamborghini Urus Performante (Gold Star)\n```\nLamborghini_UrusPerformanteRewardRecycled_2023\n```\n\nHappy Modding!",
+   "image": "images/molsheim-masterpiece.png",
+   "channel": 1577755977942441994
+  }
+ ]
 }
