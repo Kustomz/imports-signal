@@ -1,6 +1,6 @@
 {
  "kind": "csr2-instagram-posts",
- "updated": "2026-12-23T16:10:44Z",
+ "updated": "2026-12-24T19:10:45Z",
  "posts": [
   {
    "key": "18118669925115625",
@@ -130,6 +130,15 @@
    "caption": "\ud83d\udcf2 Wallpaper time! Download your favorite @thefastsaga rides here: Dom Toretto\u2019s Dodge Ice Charger, Charger Daytona, Mid-Engine Charger R/T \u201cHellacious\u201d, and 1970 Charger R/T. \ud83c\udfc1\ud83d\udca8\n\n\ud83d\udd17 Download them from the link in bio!\n\n#CSR2 #FastandFurious #FastFurious #DomToretto #CarWallpapers",
    "media_type": "image",
    "created_at": "2026-12-23 08:00:00"
+  },
+  {
+   "key": "18122742884007586",
+   "username": "csrracing",
+   "url": "https://www.instagram.com/p/DhV6qyrjxEz/",
+   "image_url": "https://raw.githubusercontent.com/Kustomz/imports-signal/main/images/instagram-18122742884007586.jpg",
+   "caption": "Think you can finish The Holiday Pursuit? \ud83c\udfc1\nOvercome every rival and claim the NILU SUMAC RED, wrapped in holiday lights and ready for the street. \n\n#CSR2 #NILU",
+   "media_type": "image",
+   "created_at": "2026-12-24 11:07:33"
   }
  ]
 }
