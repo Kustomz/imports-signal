@@ -1,6 +1,6 @@
 {
  "kind": "csr2-instagram-posts",
- "updated": "2026-12-24T19:10:45Z",
+ "updated": "2026-12-25T16:10:05Z",
  "posts": [
   {
    "key": "18118669925115625",
@@ -139,6 +139,15 @@
    "caption": "Think you can finish The Holiday Pursuit? \ud83c\udfc1\nOvercome every rival and claim the NILU SUMAC RED, wrapped in holiday lights and ready for the street. \n\n#CSR2 #NILU",
    "media_type": "image",
    "created_at": "2026-12-24 11:07:33"
+  },
+  {
+   "key": "18108131576678049",
+   "username": "csrracing",
+   "url": "https://www.instagram.com/p/DhXY6o1DfwR/",
+   "image_url": "https://raw.githubusercontent.com/Kustomz/imports-signal/main/images/instagram-18108131576678049.jpg",
+   "caption": "Happy holidays, Racers! \ud83c\udf84\nReply with the car that carried you through the year. Bonus points for the story behind it! \ud83d\udc47\n\n#CSR2 #HappyHolidays",
+   "media_type": "image",
+   "created_at": "2026-12-25 08:00:01"
   }
  ]
 }
