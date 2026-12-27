@@ -1,6 +1,6 @@
 {
  "kind": "csr2-wr-videos",
- "updated": "2026-12-25T10:42:08Z",
+ "updated": "2026-12-27T08:12:15Z",
  "posts": [
   {
    "key": "umKTVnLnxE4",
@@ -10,6 +10,20 @@
    "title": "\u3010CSR2\u3011Honda S2000 \u2018Dark Phanter\u2019, shift & tune for 7.660 special thanks eLGeZoOo",
    "url": "https://www.youtube.com/watch?v=umKTVnLnxE4",
    "published": "2026-12-25T10:34:49+00:00"
+  },
+  {
+   "key": "irGHtO8lMrg",
+   "channel": "Csr2 A_Pop",
+   "channel_id": "UCDhI4JMnpen6WgvGk7PICZw",
+   "video_id": "irGHtO8lMrg",
+   "title": "Csr2 Honda Varis S2000 \u2018Dark Panther\u2019 (Purple Star) - Shift & Tune for 7.607 \ud83d\ude0d\ud83d\ude0d ",
+   "url": "https://www.youtube.com/watch?v=irGHtO8lMrg",
+   "published": "2026-12-27T07:33:49+00:00",
+   "dyno": {
+    "crdb": "Honda_VarisS2000Reward_2005",
+    "goal": "quarter",
+    "title_et": 7.607
+   }
   }
  ]
 }
