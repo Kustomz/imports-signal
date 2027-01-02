@@ -1,61 +1,12 @@
 {
  "kind": "csr2-wr-videos",
- "updated": "2027-01-01T23:57:10Z",
- "posts": [
-  {
-   "key": "umKTVnLnxE4",
-   "channel": "joker csr2 shift & tune",
-   "channel_id": "UCPCFjMBasz2zTLoamOYHBJg",
-   "video_id": "umKTVnLnxE4",
-   "title": "\u3010CSR2\u3011Honda S2000 \u2018Dark Phanter\u2019, shift & tune for 7.660 special thanks eLGeZoOo",
-   "url": "https://www.youtube.com/watch?v=umKTVnLnxE4",
-   "published": "2026-12-25T10:34:49+00:00",
-   "dyno": {
-    "crdb": "Honda_VarisS2000RewardRecycled_2005",
-    "goal": "half",
-    "title_et": 7.66
-   }
-  },
-  {
-   "key": "irGHtO8lMrg",
-   "channel": "Csr2 A_Pop",
-   "channel_id": "UCDhI4JMnpen6WgvGk7PICZw",
-   "video_id": "irGHtO8lMrg",
-   "title": "Csr2 Honda Varis S2000 \u2018Dark Panther\u2019 (Purple Star) - Shift & Tune for 7.607 \ud83d\ude0d\ud83d\ude0d ",
-   "url": "https://www.youtube.com/watch?v=irGHtO8lMrg",
-   "published": "2026-12-27T07:33:49+00:00",
-   "dyno": {
-    "crdb": "Honda_VarisS2000Reward_2005",
-    "goal": "half",
-    "title_et": 7.607
-   }
-  },
-  {
-   "key": "tNlObsr8EI0",
-   "channel": "AXEL ITA",
-   "channel_id": "UCwMtLkU7EsR_Z13ZJcKqj9w",
-   "video_id": "tNlObsr8EI0",
-   "title": "CSR2 Ferrari Amalfi Fastest Tune & Shift Pattern",
-   "url": "https://www.youtube.com/watch?v=tNlObsr8EI0",
-   "published": "2027-01-01T15:37:35+00:00"
-  },
-  {
-   "key": "X3q9M4lqq1s",
-   "channel": "gobasPH CSR",
-   "channel_id": "UCLjKlYdys3JgAJlshDad06Q",
-   "video_id": "X3q9M4lqq1s",
-   "title": "CSR2 Nissan Z NISMO (RZ34) - 3.641 | \u274cTIRE | DAY1 TOURNAMENT SPRINT RUN",
-   "url": "https://www.youtube.com/watch?v=X3q9M4lqq1s",
-   "published": "2027-01-01T22:10:59+00:00"
-  },
-  {
-   "key": "VGR-whxEtkQ",
-   "channel": "gobasPH CSR",
-   "channel_id": "UCLjKlYdys3JgAJlshDad06Q",
-   "video_id": "VGR-whxEtkQ",
-   "title": "CSR2 Nissan GT-R NISMO GT3 - 8.004 | \u274cBODY | DAY1 TOURNAMENT",
-   "url": "https://www.youtube.com/watch?v=VGR-whxEtkQ",
-   "published": "2027-01-01T22:11:16+00:00"
-  }
+ "updated": "2027-01-02T09:07:50Z",
+ "posts": [],
+ "pruned_keys": [
+  "VGR-whxEtkQ",
+  "X3q9M4lqq1s",
+  "irGHtO8lMrg",
+  "tNlObsr8EI0",
+  "umKTVnLnxE4"
  ]
 }
